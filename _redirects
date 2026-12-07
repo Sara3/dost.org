@@ -1,1 +1,11 @@
 https://www.wearedost.org/* https://wearedost.org/:splat 301!
+/get-involved /donate 301
+/get-involved.html /donate 301
+/reports/2023 /reports/ 301
+/reports/2023.html /reports/ 301
+/reports/2024 /reports/ 301
+/reports/2024.html /reports/ 301
+/reports/2026 /reports/ 301
+/reports/2026.html /reports/ 301
+/programs/afghan-girls-build /programs/womens-education 301
+/programs/afghan-girls-build.html /programs/womens-education 301

@@ -1,21 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
  <url><loc>https://dostforgood.org/</loc></url>
- <url><loc>https://dostforgood.org/about</loc></url>
+ <url><loc>https://dostforgood.org/work</loc></url>
  <url><loc>https://dostforgood.org/impact</loc></url>
- <url><loc>https://dostforgood.org/get-involved</loc></url>
+ <url><loc>https://dostforgood.org/accountability</loc></url>
+ <url><loc>https://dostforgood.org/about</loc></url>
  <url><loc>https://dostforgood.org/team/sara-daqiq</loc></url>
  <url><loc>https://dostforgood.org/team/ahmad-zia-arman</loc></url>
  <url><loc>https://dostforgood.org/team/shakiba-daqiq</loc></url>
- <url><loc>https://dostforgood.org/programs/womens-education</loc></url>
  <url><loc>https://dostforgood.org/programs/food-and-basic-needs</loc></url>
  <url><loc>https://dostforgood.org/programs/medical-support</loc></url>
- <url><loc>https://dostforgood.org/programs/afghan-girls-build</loc></url>
+ <url><loc>https://dostforgood.org/programs/womens-education</loc></url>
  <url><loc>https://dostforgood.org/reports/</loc></url>
- <url><loc>https://dostforgood.org/reports/2026</loc></url>
  <url><loc>https://dostforgood.org/reports/2025</loc></url>
- <url><loc>https://dostforgood.org/reports/2024</loc></url>
- <url><loc>https://dostforgood.org/reports/2023</loc></url>
  <url><loc>https://dostforgood.org/reports/2022</loc></url>
  <url><loc>https://dostforgood.org/reports/2021</loc></url>
  <url><loc>https://dostforgood.org/reports/2020</loc></url>

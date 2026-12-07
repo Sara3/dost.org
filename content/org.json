@@ -1,0 +1,120 @@
+{
+  "legalName": "Dost",
+  "ein": "92-3493451",
+  "status": "501(c)(3) public charity",
+  "classification": "Public charity under section 170(b)(1)(A)(vi) of the Internal Revenue Code",
+  "incorporated": "April 4, 2023",
+  "state": "California",
+  "city": "San Francisco, California",
+  "fiscalYear": "January to December",
+  "identity": [
+    [
+      "Legal name",
+      "Dost"
+    ],
+    [
+      "Type",
+      "California nonprofit corporation, incorporated April 4, 2023"
+    ],
+    [
+      "Federal status",
+      "501(c)(3) public charity, recognized by the IRS from April 4, 2023"
+    ],
+    [
+      "EIN",
+      "92-3493451"
+    ],
+    [
+      "Tax-deductible gifts",
+      "Listed in IRS Publication 78 as eligible to receive tax-deductible contributions"
+    ],
+    [
+      "Based in",
+      "San Francisco, California"
+    ],
+    [
+      "Executive Director",
+      "Sara Daqiq"
+    ],
+    [
+      "Country Coordinator",
+      "Ahmad Zia Arman, Afghanistan"
+    ],
+    [
+      "Contact",
+      "support@dostforgood.org"
+    ]
+  ],
+  "verify": [
+    {
+      "name": "IRS Tax Exempt Organization Search",
+      "what": "The IRS’s own record of Dost’s 501(c)(3) status and its eligibility to receive tax-deductible gifts. Search for EIN 92-3493451.",
+      "url": "https://apps.irs.gov/app/eos/"
+    },
+    {
+      "name": "IRS determination letter",
+      "what": "The letter recognizing Dost as a 501(c)(3) public charity, published by the IRS. PDF, dated February 2, 2024.",
+      "url": "https://apps.irs.gov/pub/epostcard/dl/FinalLetter_92-3493451_DOST_01272024_00.pdf"
+    }
+  ],
+  "standards": [
+    {
+      "title": "We report what was delivered",
+      "text": "Six distributions since 2018 have a public report: what families received, the amounts where they were recorded, and where each figure comes from."
+    },
+    {
+      "title": "A penny in, a penny out",
+      "text": "Our goal is that 100% of what we raise goes to families. The organizers pay Dost’s costs themselves wherever they can. When a cost does come out of donations, the report lists it: in 2025 that was part of the gathering’s food and the payment-platform fees, shown beside the roughly 86% that went directly to families."
+    },
+    {
+      "title": "A plan is not a result",
+      "text": "A distribution is reported as complete only after it has been reported back from Afghanistan."
+    },
+    {
+      "title": "We protect the families we support",
+      "text": "We do not publish the names of people who receive support, or details that could identify a family."
+    },
+    {
+      "title": "Who is accountable in Afghanistan",
+      "text": "Our Country Coordinator in Afghanistan receives the funds, organizes each distribution and reports back to the team."
+    }
+  ],
+  "afterGiving": [
+    {
+      "title": "You get a receipt",
+      "text": "Givebutter, our donation platform, emails a receipt when your gift goes through. Our EIN, for your tax records, is 92-3493451."
+    },
+    {
+      "title": "Your gift is sent to Afghanistan",
+      "text": "Gifts are pooled and sent to our Country Coordinator for the next distribution."
+    },
+    {
+      "title": "Families receive support",
+      "text": "Food packages, or help with medical and school costs."
+    },
+    {
+      "title": "We publish the report",
+      "text": "What families received, the amounts recorded, and any costs paid from donations."
+    }
+  ],
+  "model": {
+    "eyebrow": "A penny in, a penny out",
+    "figure": "100%",
+    "lead": "of what we raise is meant for families. That is the goal every year.",
+    "text": "We call it a penny in, a penny out. The organizers pay Dost’s costs themselves wherever they can, so that what you give goes to families.",
+    "rows": [
+      {
+        "k": "Your gift",
+        "v": "Becomes food, medical care and schooling for families in Afghanistan."
+      },
+      {
+        "k": "Transfer fees and event costs",
+        "v": "Paid by the organizers themselves wherever they can."
+      },
+      {
+        "k": "If a cost does come out of donations",
+        "v": "We itemize it in that year’s report. In 2025, about 86% went directly to families."
+      }
+    ]
+  }
+}

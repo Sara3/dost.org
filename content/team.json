@@ -8,12 +8,12 @@
     "height": 800,
     "linkedin": "https://www.linkedin.com/in/saradaqiq",
     "paragraphs": [
-      "Sara Daqiq started Dost to help families back home in Afghanistan, and has led it as Executive Director since June 2023. She oversees fundraising, coordination with Dost’s Country Coordinator in Afghanistan, and the annual reports that account for each distribution.",
-      "Dost’s public record begins in 2018 with an Eid appeal among friends and family. Each year since has added a record to the archive, from support for eight families in 2018 to food packages for 110 families in Daikundi in 2022.",
-      "Sara is a software engineer. At Okta, from 2017 to 2020, she worked on the identity standards OAuth 2.0, OpenID Connect and SCIM and spoke at eight industry conferences, including Oktane18 and Silicon Valley Code Camp. At Uber, from 2020 to 2024, she built privacy systems, including its Privacy Center. She has taught graduate software design at Harvard Extension School and is the founder of Grail.",
+      "Sara Daqiq started Dost to help families back home in Afghanistan, and has led it as Executive Director since June 2023. She oversees fundraising, coordination with Dost’s Country Coordinator in Afghanistan, and the reports that account for each distribution.",
+      "Dost began in 2018 as an Eid appeal among friends and family and was incorporated as a nonprofit in 2023. Its reports run from support for eight families in 2018 to food packages for 110 families in Daikundi in 2022.",
+      "Her work in Afghanistan began earlier. In 2011 she founded AccessLocal in Kabul, which connected Afghan artisans and small businesses with international customers and taught literacy and financial planning to women in rural Afghanistan. Sara is a software engineer. At Okta, from 2017 to 2020, she worked with the identity standards OAuth 2.0, OpenID Connect and SCIM and spoke at eight industry conferences, including Oktane18 and Silicon Valley Code Camp. At Uber, from 2020 to 2024, she built privacy systems, including its Privacy Center. She has taught graduate software design at Harvard Extension School and is the founder of Grail.",
       "She holds a master’s degree in computer science from Harvard Extension School and a bachelor’s degree from Georgetown College, and is a member of the OpenID Foundation’s AI Identity Management Community Group."
     ],
-    "sourceNote": "Role, career and education from Sara Daqiq’s current résumé and public LinkedIn profile, December 2026; conference talks confirmed on the organizers’ pages. The opening line and quotation are from her letter to supporters about the 2025 distribution. Portrait: her LinkedIn profile photo, which she supplied on December 7, 2026.",
+    "sourceNote": "Role, career and education from Sara Daqiq’s current résumé and public LinkedIn profile, December 2026; conference talks confirmed on the organizers’ pages. AccessLocal from her LinkedIn profile and her 2019 Girl Geek X speaker biography. The opening line and quotation are from her letter to supporters about the 2025 distribution. Portrait: her LinkedIn profile photo, which she supplied on December 7, 2026.",
     "facts": [
       [
         "At Dost",
@@ -40,7 +40,8 @@
       "text": "Your support doesn’t just fund a project; it restores hope for real families trying to rebuild their lives.",
       "context": "From her letter to supporters about the 2025 distribution"
     },
-    "imageSource": "LinkedIn profile photo, supplied by Sara Daqiq on December 7, 2026"
+    "imageSource": "LinkedIn profile photo, supplied by Sara Daqiq on December 7, 2026",
+    "summary": "Leads fundraising, coordination with Afghanistan and reporting to donors."
   },
   {
     "id": "ahmad-zia-arman",
@@ -51,8 +52,7 @@
     "width": 640,
     "height": 800,
     "paragraphs": [
-      "Ahmad Zia Arman coordinates Dost’s work in Afghanistan. He receives donated funds sent for local assistance, coordinates their distribution to people in need, and reports back to the organization on how support is delivered.",
-      "His role connects local distribution with Dost’s organizing team, keeping the receipt of funds, delivery of assistance and reporting connected."
+      "Ahmad Zia Arman is Dost’s Country Coordinator in Afghanistan. He receives the funds Dost sends, organizes each distribution and reports back with photographs. He posts publicly as Zia Arman, and his field reports from the 2021 Miramor and 2022 Daikundi distributions are reproduced in those reports."
     ],
     "responsibilities": [
       [
@@ -69,7 +69,12 @@
       ]
     ],
     "sourceNote": "Full name, country role and responsibilities supplied directly by the organization owner. No earlier education, employment or personal biography has been supplied.",
-    "imageOriginal": "assets/ahmad-zia-arman-headshot.png"
+    "imageOriginal": "assets/ahmad-zia-arman-headshot.png",
+    "summary": "Receives donated funds, organizes each distribution and reports back.",
+    "fieldReports": [
+      2021,
+      2022
+    ]
   },
   {
     "id": "shakiba-daqiq",
@@ -85,6 +90,7 @@
       "As a founding engineer of Afghan Girls Build, she helped establish a programming boot camp that supported students in building projects and pursuing internships. Her work also includes mentoring aspiring technologists."
     ],
     "sourceNote": "Adapted from the original Dost biography at commit 1be8975. Public LinkedIn profile reviewed September 30, 2026, confirming Wellesley College and Afghan Girls Build. MIT coursework is described in the original biography; no MIT degree is claimed.",
-    "imageOriginal": "api/headshots/shakiba.jpg"
+    "imageOriginal": "api/headshots/shakiba.jpg",
+    "summary": "Brings experience in programming, teaching and community education."
   }
 ]

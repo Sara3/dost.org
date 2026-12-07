@@ -1,58 +1,60 @@
-# Content sources for the December 2026 revision
+# Content sources, December 2026
 
-Every new statement on the site and where it comes from. “Reports file” means `content/reports.json` as it stood before this revision, whose own sources are listed in the README.
+Every statement added or changed in the trust review and where it comes from. “Reports file” means `content/reports.json`, whose own sources are listed in the README.
 
-## Figures and records
+## Legal identity
 
 | Statement | Page | Source |
 | --- | --- | --- |
-| 9 years on the public record | Home, Impact | One record per year, 2018–2026, in the reports file |
-| 6 completed distribution reports | Home, Impact | 2018, 2019, 2020, 2021, 2022 and 2025 are typed `report` in the reports file |
-| 110 families in a single report, the highest count on record (Daikundi, April 2022) | Home, Impact, timeline | 2022 record; Dari field post in `assets/records/2022/` |
-| 3 areas of support | Home, Impact | The three areas the site has always named: women’s education, food and basic needs, medical support |
-| 86 per cent of what was raised in 2025 went directly to families | Impact, donor questions | 2025 record: ≈ $4,496 of $5,226 |
-| 44 households (2020): the Shahristan care packages | Impact | 2020 record |
-| $107 planned food package (2023), shown as a planned figure | Impact | 2023 project brief |
-| $54 per family; one bag of flour, one bag of rice, one container of oil | 2022 report, food page, Impact, Get involved | Dari field post, April 1, 2022 |
-| One bag of flour, one bag of rice, one container of oil per family (2021) | 2021 report, food page | Dari field post, May 28, 2021 |
-| “one of the most remote places in the world” | Home, Impact, Our story, 2022 report | Sara Daqiq’s post of April 1, 2022, in `assets/records/2022/` |
-| 2025: event expenses of about $1,500, of which about $600 came from donations | 2025 report | Sara Daqiq’s letter to supporters about the 2025 distribution |
-| 2025: seven families, including households in Daikundi and Kabul; support described by kind | 2025 report, medical and education pages | The same letter. Individual families are not described: no names, ages, circumstances or medical details |
-| Literacy classes named as a current focus | 2025 report, education page | The same letter |
-| Workplace matching, volunteering, contributing food | Home, Get involved | The same letter |
-| Appeal of June 4, 2018, first for four families | Timeline, Our story, profile | Facebook record in `assets/records/2018/` and the 2018 record |
-| Sara Daqiq, Executive Director since June 2023 | Timeline, profile, Our story | Her current résumé and public LinkedIn profile |
-| Ramadan gatherings on March 14, 2025 and March 14, 2026 | Get involved, timeline | Partiful links already on the site |
-| Dost is the Dari word for friend | Our story, donor questions | Common Dari and Persian usage (دوست) |
+| Legal name Dost; EIN 92-3493451; San Francisco, California | Top bar, trust bar, footer, Accountability, Contact, donation page | IRS Tax Exempt Organization Search, read December 7, 2026 |
+| 501(c)(3) public charity under section 170(b)(1)(A)(vi); recognized from April 4, 2023 | Accountability, About, timeline, donor questions | IRS determination letter dated February 2, 2024, published by the IRS |
+| Listed in IRS Publication 78; gifts tax-deductible to the extent allowed by law | Accountability, footer, donation page, donor questions | The same IRS record: “On Publication 78 Data List: Yes”, deductibility code PC |
+| California nonprofit corporation, incorporated April 4, 2023 | Accountability, About, timeline | Copies of California Secretary of State data (entity 5626837) and the IRS effective date. The state’s own search could not be read; owner to confirm |
 
-## Removed in this revision
+The IRS record also lists an automatic revocation dated May 15, 2026 and a reinstatement letter dated October 15, 2026, retroactive to that date. The site neither states nor contradicts this.
 
-The year-by-year chart, the map highlighting Daikundi and Kabul, the full year table and the reading rules were taken off the site at the owner’s direction. The reports name those two provinces because that is where families in need were identified, not because support is limited to them. Every year’s record remains in `reports/`.
+## Money
+
+| Statement | Page | Source |
+| --- | --- | --- |
+| “A penny in, a penny out”; the goal is that 100% of what is raised goes to families | Home, Accountability, donation page, closing band, footer, donor questions | The Executive Director, December 7, 2026 |
+| The organizers pay costs themselves wherever they can | The same pages | Her 2025 letter to supporters: she covered the event’s cost as far as she could, and about $600 came out of the fundraiser |
+| In 2025 about 86% went directly to families | Accountability, 2025 report, donor questions | Reports file: ≈ $4,496 of $5,226; ≈ $600 ingredients and ≈ $130 platform fees from donations |
+| Givebutter emails a receipt when a gift goes through | Donation page, Contact, donor questions | Givebutter’s help pages. Whether Dost’s receipts show the EIN is for the owner to check |
+
+## Results
+
+| Statement | Page | Source |
+| --- | --- | --- |
+| 249 families and households across five reported distributions | Impact | 8 (2018) + 44 (2020) + 80 (2021) + 110 (2022) + 7 (2025), reports file. The 2019 report and the 2020 cash support in Kabul give no count |
+| 110 families; $6,000; $54 per family; flour, rice and cooking oil | Home, Impact, 2022 report, food page | Dari field post of April 1, 2022, in `assets/records/2022/` |
+| 80 families in Miramor district; the appeal had planned for 60 | Home, Impact, 2021 report, timeline | Dari field post of May 28, 2021, in `assets/records/2021/`; the May 9 appeal |
+| 44 households; $5,000 and $1,805.09 | Impact, 2020 report, timeline | Reports file |
+| $1,031.59 available in 2019; $1,023.59 after an $8 transfer fee | Impact (rounded to $1,032), 2019 report | Reports file |
+| 8 families, $1,300 (2018) | Impact, 2018 report, timeline | Reports file |
+| Ahmad Zia Arman, who posts as Zia Arman, posted the 2021 and 2022 field reports | Impact, 2021 and 2022 reports, his profile | The posts themselves |
+| Six reported distributions since 2018 | Home, Impact, Accountability, donation page | 2018, 2019, 2020, 2021, 2022 and 2025 in the reports file |
+| 2023, 2024 and 2026 in one line each | Reports index, timeline | Reports file; no distribution report exists for those years |
 
 ## The need
 
 | Figure | Publisher and date | Link |
 | --- | --- | --- |
-| 21.9 million people, about 45 per cent of the population, projected to need humanitarian assistance in 2026 | UN OCHA, Humanitarian Needs and Response Plan 2026, December 2025 | https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-needs-and-response-plan-2026-december-2025 |
-| 15.9 million people (32 per cent) in crisis-level or worse food insecurity, September–October 2026; 19.2 million projected for November 2026–April 2027 | IPC analysis, reported by UN News, October 2026 | https://news.un.org/en/story/2026/10/1168605 |
-| Emergency outcomes expected in Daykundi, Faryab and Ghor through April 2026 | FEWS NET, Food Security Outlook, February–September 2026 | https://reliefweb.int/report/afghanistan/afghanistan-food-security-outlook-2026-wheat-harvest-expected-significantly-improve-food-access-countrywide-february-september-2026 |
-| Literacy of 22.6 per cent among women and 52.1 per cent among men | UNESCO data for 2022, cited by UNAMA | https://unama.unmissions.org/en/node/136666 |
-
-Figures on the restrictions on girls’ schooling were found (UNICEF, August 2026) and deliberately left off the site. Whether to state them beside a named coordinator inside Afghanistan is the owner’s decision.
+| 21.9 million people, about 45 percent of the population, projected to need humanitarian assistance in 2026 | UN OCHA, Humanitarian Needs and Response Plan 2026, December 2025 | https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-needs-and-response-plan-2026-december-2025 |
+| 15.9 million people, more than 32 percent, in crisis-level or worse food insecurity; 19.2 million projected for the winter | IPC analysis, reported by UN News, October 2026 | https://news.un.org/en/story/2026/10/1168605 |
 
 ## Sara Daqiq’s biography
 
 | Statement | Source |
 | --- | --- |
-| Okta, 2017–2020; OAuth 2.0, OpenID Connect, SCIM; eight conferences including Oktane18 and Silicon Valley Code Camp | Current résumé; talk pages on okta.com and siliconvalley-codecamp.com |
+| Founded AccessLocal in Kabul in 2011; artisans and small businesses; literacy and financial planning for women | Her LinkedIn profile; her 2019 Girl Geek X speaker biography. For her to confirm |
+| Okta, 2017–2020; worked with OAuth 2.0, OpenID Connect and SCIM; eight conferences including Oktane18 and Silicon Valley Code Camp | Current résumé; talk pages on okta.com and siliconvalley-codecamp.com |
 | Uber, 2020–2024; privacy systems including the Privacy Center | Current résumé |
-| Taught graduate software design at Harvard Extension School | Current résumé |
+| Taught graduate software design at Harvard Extension School | Current résumé: teaching staff, CSCI E-97 |
 | Founder of Grail | Current résumé; LinkedIn |
 | Master’s in computer science, Harvard Extension School; bachelor’s, Georgetown College | Current résumé; Georgetown College news, February 2020 |
 | Member, OpenID Foundation AI Identity Management Community Group | Current résumé |
 
-Left out on purpose: user numbers for her companies, the earlier “software architect” and “15 years” wording, and personal history beyond her own published line about helping families back home in Afghanistan.
-
 ## Not changed
 
-Shakiba Daqiq’s and Ahmad Zia Arman’s biographies are as they were. Shakiba’s public profile describes her as co-founder and instructor at Afghan Girls Build, where the site says founding engineer; that wording is hers and the owner’s to settle.
+Shakiba Daqiq’s biography is as it was. Her public profile describes her as co-founder and instructor at Afghan Girls Build, where the site says founding engineer; that wording is hers and the owner’s to settle. Ahmad Zia Arman’s profile says only what the owner supplied, plus a pointer to the two field reports he posted.

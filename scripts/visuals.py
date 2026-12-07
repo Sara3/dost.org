@@ -15,7 +15,7 @@ def breakdown(spec, heading='h2'):
         label = f'<b>{share:.0f}%</b>' if share >= 14 else ''
         segments.append(f'<span class="split-part part-{part["role"]}" style="flex:{part["amount"]:g} 1 0">{label}</span>')
         legend.append(f'<li><i class="key part-{part["role"]}"></i><span>{e(part["label"])}</span><b>{e(part["display"])}</b><em>{share:.1f}%</em></li>')
-        spoken.append(f'{part["label"]}: {part["display"]}, {share:.1f} per cent')
+        spoken.append(f'{part["label"]}: {part["display"]}, {share:.1f} percent')
     return (
         f'<figure class="split"><figcaption><{heading}>{e(spec["title"])}</{heading}><p>{e(spec["total"])}</p></figcaption>'
         f'<div class="split-bar" role="img" aria-label="{e("; ".join(spoken))}">{"".join(segments)}</div>'
@@ -26,7 +26,8 @@ def breakdown(spec, heading='h2'):
 def timeline(items, prefix=''):
     rows = ''.join(
         f'<li><span class="timeline-year">{e(item["year"])}</span><div><h3>{e(item["title"])}</h3><p>{e(item["text"])}</p>'
-        f'<a class="text-link" href="{prefix}{e(item["href"])}">{e(item["link"])} <span aria-hidden="true">→</span></a></div></li>'
+        + (f'<a class="text-link" href="{prefix}{e(item["href"])}">{e(item["link"])} <span aria-hidden="true">→</span></a>' if item.get('href') else '')
+        + '</div></li>'
         for item in items)
     return f'<ol class="timeline">{rows}</ol>'
 
