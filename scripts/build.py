@@ -64,7 +64,10 @@ def cta(p=''):
 PAGES=[]
 ORGANIZATION=json.dumps({'@context':'https://schema.org','@type':'NGO','name':'Dost','url':SITE_URL+'/','email':CONTACT_EMAIL,'description':'A grassroots U.S. nonprofit dedicated to women’s education and families’ basic needs in Afghanistan.','areaServed':'Afghanistan','founder':{'@type':'Person','name':'Sara Daqiq'}},ensure_ascii=False)
 def page(title,body,p='',description='Dost is a grassroots nonprofit dedicated to women’s education and basic needs in Afghanistan. Explore our work, local coordination and annual reports.',extra_head='',path='',current='',index=True):
- url=f'{SITE_URL}/{"" if path=="index.html" else path}'
+ # The host serves pages without the .html ending, so canonical addresses match what visitors see.
+ clean=path[:-5] if path.endswith('.html') else path
+ clean=clean[:-5] if clean.endswith('index') else clean
+ url=f'{SITE_URL}/{clean}'
  if index:PAGES.append(url)
  social=f'<link rel="canonical" href="{url}"><meta property="og:url" content="{url}"><meta property="og:site_name" content="Dost"><meta property="og:image" content="{SITE_URL}/{SOCIAL_IMAGE}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">' if index else '<meta name="robots" content="noindex">'
  data=f'<script type="application/ld+json">{ORGANIZATION}</script>' if path=='index.html' else ''
