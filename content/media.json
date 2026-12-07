@@ -9,7 +9,9 @@
     "alt": "An instructor leads a class while women follow along with notebooks and laptops",
     "caption": "A class with an instructor and participants using notebooks and laptops. From Dost’s teaching archive.",
     "year": null,
-    "yearNote": "Year not yet confirmed"
+    "yearNote": "Year not yet confirmed",
+    "thumbnail": "assets/gallery/thumbs/content-teaching.jpg",
+    "thumbnailWidth": 480
   },
   {
     "type": "photo",
@@ -21,7 +23,37 @@
     "alt": "Rows of food packages laid out in a mountain landscape, with people gathered beside a truck",
     "caption": "Food packages laid out before distribution in Afghanistan.",
     "year": null,
-    "yearNote": "Year not yet confirmed"
+    "yearNote": "Year not yet confirmed",
+    "thumbnail": "assets/gallery/thumbs/landingSlides-landing3.jpg",
+    "thumbnailWidth": 480
+  },
+  {
+    "type": "photo",
+    "src": "api/content/images/7.jpg",
+    "width": 2048,
+    "height": 921,
+    "title": "Unloading the truck",
+    "short": "Unloading",
+    "alt": "Men unload sacks from a blue truck and set them out in rows with yellow oil containers, below a large mountain.",
+    "caption": "Sacks are unloaded from a truck and set out in rows in the mountains of Afghanistan.",
+    "year": null,
+    "yearNote": "Year not yet confirmed",
+    "thumbnail": "assets/gallery/thumbs/images-7.jpg",
+    "thumbnailWidth": 480
+  },
+  {
+    "type": "photo",
+    "src": "api/content/images/2.jpg",
+    "width": 2048,
+    "height": 1024,
+    "title": "Supplies below the mountains",
+    "short": "Mountain valley",
+    "alt": "Rows of white sacks and yellow oil containers on open ground below snow-capped mountains.",
+    "caption": "Food sacks and cooking-oil containers laid out in rows in a mountain valley in Afghanistan.",
+    "year": null,
+    "yearNote": "Year not yet confirmed",
+    "thumbnail": "assets/gallery/thumbs/images-2.jpg",
+    "thumbnailWidth": 480
   },
   {
     "type": "video",
@@ -37,15 +69,59 @@
   },
   {
     "type": "photo",
-    "src": "api/content/images/23.jpg",
-    "width": 640,
-    "height": 1352,
-    "title": "Supplies ready to go",
-    "short": "From the courtyard",
-    "alt": "A vertical photograph of bags of food supplies arranged along a courtyard",
-    "caption": "Food supplies arranged in a courtyard. An original phone photograph from the archive.",
+    "src": "api/content/images/12.jpg",
+    "width": 960,
+    "height": 643,
+    "title": "A long line on the hillside",
+    "short": "Hillside line",
+    "alt": "A high view of a long line of people collecting white sacks along a stony village path.",
+    "caption": "A long line of people collects food sacks along a village path in Afghanistan.",
     "year": null,
-    "yearNote": "Year not yet confirmed"
+    "yearNote": "Year not yet confirmed",
+    "thumbnail": "assets/gallery/thumbs/images-12.jpg",
+    "thumbnailWidth": 480
+  },
+  {
+    "type": "photo",
+    "src": "api/content/images/19.jpg",
+    "width": 960,
+    "height": 643,
+    "title": "Rows of food sacks",
+    "short": "Sacks in rows",
+    "alt": "Rows of white sacks with yellow oil bottles running up a dirt slope toward mud-brick houses.",
+    "caption": "Food sacks laid out in rows on a slope below village houses in Afghanistan.",
+    "year": null,
+    "yearNote": "Year not yet confirmed",
+    "thumbnail": "assets/gallery/thumbs/images-19.jpg",
+    "thumbnailWidth": 480
+  },
+  {
+    "type": "photo",
+    "src": "api/content/images/27.jpg",
+    "width": 1352,
+    "height": 640,
+    "title": "Along a village lane",
+    "short": "Village lane",
+    "alt": "People stand in two lines along a village lane, each beside sacks of flour and a yellow container.",
+    "caption": "Households wait beside their food packages along a village lane in Afghanistan.",
+    "year": null,
+    "yearNote": "Year not yet confirmed",
+    "thumbnail": "assets/gallery/thumbs/images-27.jpg",
+    "thumbnailWidth": 480
+  },
+  {
+    "type": "photo",
+    "src": "api/content/images/5.jpg",
+    "width": 2048,
+    "height": 921,
+    "title": "Distribution on a plateau",
+    "short": "Plateau",
+    "alt": "A wide view of a blue truck beside long rows of white sacks and yellow oil containers, with people gathered around and mountains behind.",
+    "caption": "Food packages set out around a truck on a mountain plateau in Afghanistan.",
+    "year": null,
+    "yearNote": "Year not yet confirmed",
+    "thumbnail": "assets/gallery/thumbs/images-5.jpg",
+    "thumbnailWidth": 480
   },
   {
     "type": "photo",
@@ -57,6 +133,36 @@
     "alt": "Bags of food and supplies laid out near homes in Afghanistan",
     "caption": "Food supplies prepared for distribution near homes in Afghanistan.",
     "year": null,
-    "yearNote": "Year not yet confirmed"
+    "yearNote": "Year not yet confirmed",
+    "thumbnail": "assets/gallery/thumbs/landingSlides-landing6.jpg",
+    "thumbnailWidth": 480
+  },
+  {
+    "type": "photo",
+    "src": "api/content/images/13.jpg",
+    "width": 960,
+    "height": 643,
+    "title": "Seated with their packages",
+    "short": "Waiting",
+    "alt": "People sit beside white sacks and bags on a dusty slope between village buildings.",
+    "caption": "People sit beside their food sacks in a village in Afghanistan.",
+    "year": null,
+    "yearNote": "Year not yet confirmed",
+    "thumbnail": "assets/gallery/thumbs/images-13.jpg",
+    "thumbnailWidth": 480
+  },
+  {
+    "type": "photo",
+    "src": "api/content/images/23.jpg",
+    "width": 640,
+    "height": 1352,
+    "title": "Supplies ready to go",
+    "short": "From the courtyard",
+    "alt": "A vertical photograph of bags of food supplies arranged along a courtyard",
+    "caption": "Food supplies arranged in a courtyard. An original phone photograph from the archive.",
+    "year": null,
+    "yearNote": "Year not yet confirmed",
+    "thumbnail": "assets/gallery/thumbs/images-23.jpg",
+    "thumbnailWidth": 227
   }
 ]

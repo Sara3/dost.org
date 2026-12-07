@@ -12,7 +12,13 @@ The downloadable website includes optimized media and the updater, with empty ye
 
 ## Organization
 
-- `index.html` — homepage, work, community, and team.
+- `index.html` — homepage: at-a-glance figures, gallery, areas of work, the year-by-year chart, annual reports, map, the need, a note from the Executive Director, ways to help, team and donor questions.
+- `about.html` — Our story: how Dost began, a 2017–2026 timeline, how a gift reaches a family, and the team. Edit `content/about.html`.
+- `impact.html` — the record year by year: chart, full table, money breakdowns, dated examples, map, and the rules for reading the numbers. Edit `content/impact.html`.
+- `get-involved.html` — ways to give and help, and the Ramadan gatherings. Edit `content/get-involved.html`.
+- `programs/` — one page per area of work (women’s education, food & basic needs, medical support) plus the Afghan Girls Build project record, all from `content/programs.json`.
+- `content/site.json` — shared content: at-a-glance figures, timeline, places, the four “need” figures with their sources, ways to help, dated examples, reading rules and donor questions.
+- `content/map.json` — province outlines for the locator map (see “Map” below). `scripts/visuals.py` draws the chart, bars, map, timeline and flow.
 - `donate.html` — one-time and recurring giving through the embedded Givebutter form.
 - `content/donate.html` — editable donation-page introduction, photo and reporting information.
 - `reports/` — annual archive and one page per year, 2018–2026.
@@ -97,3 +103,55 @@ The photo and video gallery appears immediately after the homepage introduction,
 The dedicated donation page embeds Givebutter widget `L3xbQ8` once and loads the owner-supplied installation script only on that page. The account ID is a public widget identifier, not an API secret. Navigation and giving links lead to this local donation page; dated report sources continue to reference their original fundraising campaigns. A direct link to `https://givebutter.com/dostforgood` remains available if the embed cannot load.
 
 Publish the campaign in Givebutter and enable the intended one-time/monthly frequencies before publishing this integration. Amounts, recurring settings, branding, optional tips and payment methods are controlled in Givebutter. The website does not create or charge a recurring plan. Givebutter must separately register `dostforgood.org` for embedded Apple Pay to appear. Its widget needs an internet connection; offline archives still work without it.
+
+
+## Richer site, December 2026
+
+The site keeps its design and its sourcing rules and adds depth. Nothing was added that the record does not support.
+
+| Addition | Where | Source of the facts |
+| --- | --- | --- |
+| At-a-glance figures | Home, Impact | Counted from `content/reports.json`: 9 yearly records, 6 completed distribution reports, 110 families in 2022, 2 provinces named |
+| Year-by-year chart and table | Home, Impact | The `record` object on each year in `content/reports.json`. Completed distributions and the one planned target use different marks; years without a count show none |
+| Money breakdowns | Impact, 2025 and 2020 reports | The `breakdown` object on those years. 2025: ≈ $4,496 + ≈ $600 + $130 = $5,226 |
+| Locator map | Home, Impact | Places already named in the reports |
+| “The need, in four figures” | Home | UN OCHA, IPC (via UN News), FEWS NET and UNESCO (via UNAMA); each links to its page and carries its date |
+| Note from the Executive Director | Home, Our story, profile | Sara Daqiq’s letter to supporters about the 2025 distribution |
+| Ways to help | Home, Get involved | The same letter: workplace matching, volunteering at the gathering, contributing food |
+| Area pages | `programs/` | Existing report summaries, regrouped by kind of support |
+| 2025 support by kind | 2025 report, education and medical pages | The letter. Individual families are not described |
+| $54 per family, package contents | 2021 and 2022 reports | The Dari field posts in `assets/records/` |
+
+The full claim-by-claim list is in `docs/content-sources.md`. The photo decisions are in `docs/photo-review.md`.
+
+### Portraits
+
+Team portraits are optimized copies in `assets/team/`, about 60 KB each instead of 1–2 MB. To replace one, run:
+
+```
+python3 scripts/optimize_images.py portrait sara-daqiq ~/Downloads/linkedin-photo.jpg
+```
+
+```
+python3 scripts/build.py
+```
+
+The first command resizes the photo, removes its metadata and records the new size in `content/team.json`. The portrait appears on the team card, the profile dialog, the profile page, the homepage note and Our story. Running `python3 scripts/optimize_images.py` with no arguments refreshes every portrait, the gallery thumbnails in `assets/gallery/thumbs/` and the link-preview image `assets/social-card.jpg`.
+
+### Map
+
+`content/map.json` holds simplified province outlines derived from Natural Earth data as packaged in Datamaps 0.5.9 (MIT licence). That source labels Daykundi and Panjshir with their pre-2004 parent provinces; both are relabelled by position. Only Daikundi and Kabul are highlighted, because those are the provinces the reports name.
+
+### Checks run on this revision
+
+- `python3 -m unittest test_media` in `scripts/`: 3 tests pass.
+- Internal links, anchors and image references across all 25 pages: none missing.
+- axe-core (WCAG 2.1 A and AA, best practice) on all 25 pages at 1440 px and 390 px: no violations, no horizontal overflow, no script errors.
+
+### Still open
+
+1. Sara’s portrait is still the earlier photograph. The LinkedIn profile photo could not be fetched automatically; replace it with the command above.
+2. The five Medium reports, the Zeffy page and the Partiful pages were not re-read for this revision. Figures from them are unchanged from the September 2026 summaries.
+3. Photographs of classes show students who can be recognised. No new ones were added; see `docs/photo-review.md` for the decision that is the owner’s to make.
+4. Legal name, EIN and the date of tax exemption are still to confirm before a footer line or a tax-deductibility statement is added.
+5. No detail of current literacy classes has been published. The 2025 letter names them as a focus; locations, numbers and dates are not on record here.

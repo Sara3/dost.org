@@ -1,0 +1,49 @@
+<main id="main">
+  <div class="container">
+    <section class="page-intro">
+      <div class="breadcrumbs"><a href="index.html">Home</a> / Impact</div>
+      <p class="eyebrow">{{ARCHIVE_RANGE}} · Impact</p>
+      <h1>The record,<br>year by year.</h1>
+      <p>What each year’s report says was raised, sent and distributed, and where. Approximate amounts are marked ≈, and nothing is added up across years.</p>
+    </section>
+    {{GLANCE}}
+  </div>
+
+  <section class="section yearly-section" id="record">
+    <div class="container">
+      {{RECORD_CHART_FULL}}
+      <h3 class="subsection-title" id="record-table">Every year, with funds and places</h3>
+      {{RECORD_TABLE}}
+    </div>
+  </section>
+
+  <section class="section split-section" id="funds">
+    <div class="container">
+      <div class="section-head"><div><p class="eyebrow">Following the money</p><h2>Where the money went.</h2></div><p>Two years carry enough detail to show how a total divides. The other records give a single amount, or none.</p></div>
+      <div class="split-grid">{{BREAKDOWNS}}</div>
+    </div>
+  </section>
+
+  <section class="section examples-section" id="examples">
+    <div class="container">
+      <div class="section-head"><div><p class="eyebrow">In practice</p><h2>What a contribution has provided.</h2></div><p>Four dated figures from the record. Prices change from year to year, so none of them is a current cost.</p></div>
+      {{EXAMPLES}}
+    </div>
+  </section>
+
+  <section class="section places-section" id="where">
+    <div class="container">
+      <div class="section-head"><div><p class="eyebrow">Where support has reached</p><h2>Daikundi and Kabul.</h2></div><p>The two provinces named in our reports. Most distributions have taken place in the mountain districts of Daikundi.</p></div>
+      {{PLACES}}
+    </div>
+  </section>
+
+  <section class="section reading-section" id="reading">
+    <div class="container">
+      <div class="section-head"><div><p class="eyebrow">Method</p><h2>How to read the record.</h2></div><p>The rules these pages follow, so that a number means the same thing wherever it appears.</p></div>
+      {{READING}}
+      <div class="archive-bottom"><p>Each record names its source, and most link to the original. The summaries can be downloaded for offline reference.</p><a class="text-link" href="reports/index.html">Open the annual archive <span aria-hidden="true">→</span></a></div>
+    </div>
+  </section>
+  {{CTA}}
+</main>

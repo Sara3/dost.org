@@ -1,5 +1,204 @@
 [
   {
+    "id": "womens-education",
+    "title": "Women’s education",
+    "eyebrow": "Area of support · 01",
+    "area": "Women’s education",
+    "description": "Teaching activities and help with education costs, with a particular commitment to women’s learning.",
+    "bodyHeading": "Learning as a lasting form of support.",
+    "metrics": [
+      [
+        "2017",
+        "First Afghan Girls Build session, in Kabul"
+      ],
+      [
+        "HTML · CSS · JS",
+        "Taught in the bootcamp"
+      ],
+      [
+        "2025",
+        "School costs within support for seven families"
+      ]
+    ],
+    "paragraphs": [
+      "Dost describes itself as a grassroots commitment to women’s education and to families’ basic needs in Afghanistan. Education appears in the record in three ways: a teaching project, support with school costs, and a stated focus on literacy.",
+      "The teaching project is Afghan Girls Build, a free web-development bootcamp whose first session took place in Kabul in winter 2017. Participants worked through HTML, CSS and JavaScript toward building a website of their own.",
+      "Education costs are part of direct family support. In 2025, support for one of the seven families covered children’s schooling.",
+      "In her letter to supporters about the 2025 distribution, Dost’s Executive Director named literacy classes, together with direct support to families, as the organization’s current focus."
+    ],
+    "sections": [
+      {
+        "heading": "In the record",
+        "items": [
+          "2017: Afghan Girls Build holds its first session in Kabul",
+          "2025: school costs for one family, within support for seven families",
+          "2025 letter: literacy classes named as a current focus"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "afghan-girls-build.html",
+        "label": "Afghan Girls Build project record",
+        "note": "Program format, curriculum and first-session history."
+      },
+      {
+        "url": "../reports/2025.html",
+        "label": "2025 distribution report",
+        "note": "Support with school costs, and the letter naming literacy classes."
+      }
+    ],
+    "note": "Class locations, schedules and participant numbers for current literacy teaching are not published on this site. Photographs in Dost’s teaching archive are not assigned a year or a course."
+  },
+  {
+    "id": "food-and-basic-needs",
+    "title": "Food & basic needs",
+    "eyebrow": "Area of support · 02",
+    "area": "Food & basic needs",
+    "description": "Food packages, groceries and financial assistance that help families meet essential household needs.",
+    "bodyHeading": "Staple food, delivered close to home.",
+    "image": {
+      "src": "api/content/images/5.jpg",
+      "width": 2048,
+      "height": 921,
+      "alt": "A wide view of a blue truck beside long rows of white sacks and yellow oil containers, with people gathered around and mountains behind.",
+      "caption": "Food packages set out around a truck on a mountain plateau in Afghanistan · Dost photo archive, year not yet confirmed"
+    },
+    "metrics": [
+      [
+        "110",
+        "Families in the 2022 distribution, the highest count in a single report"
+      ],
+      [
+        "3 staples",
+        "Flour, rice and cooking oil in the 2021 and 2022 packages"
+      ],
+      [
+        "$54",
+        "Per family, per the 2022 field update"
+      ]
+    ],
+    "paragraphs": [
+      "Food packages appear in every completed distribution from 2018 to 2022, alongside cash assistance in 2018, 2019 and 2020. The reports run from eight families in 2018 to 110 families in Daikundi in 2022.",
+      "The packages are built around staples. The 2018 report lists rice, flour, oil and macaroni. The field updates for 2021 and 2022 describe one bag of flour, one bag of rice and one container of cooking oil for each family.",
+      "Some support has been given as cash. In 2020, during the COVID-19 lockdown, $1,805.09 was distributed as cash assistance in Kabul alongside care packages in Shahristan."
+    ],
+    "sections": [
+      {
+        "heading": "What a package has contained",
+        "table": {
+          "headers": [
+            "Year",
+            "Contents",
+            "Record"
+          ],
+          "rows": [
+            [
+              "2018",
+              "Rice, flour, oil and macaroni",
+              "Completed distribution, six families"
+            ],
+            [
+              "2021",
+              "One bag each of flour and rice, one container of cooking oil",
+              "Completed distribution, 80 families"
+            ],
+            [
+              "2022",
+              "One bag each of flour and rice, one container of cooking oil",
+              "Completed distribution, 110 families"
+            ],
+            [
+              "2023",
+              "21 kg rice, 84 kg flour, 10 liters cooking oil, 14 kg pasta",
+              "Plan: $107 per package, 100 households"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "How a distribution is organized",
+        "items": [
+          "Funds are raised ahead of Ramadan or Eid and sent to Afghanistan.",
+          "Supplies are bought and brought to the distribution area. The 2023 plan describes buying in Kabul and transporting to the village.",
+          "Our Country Coordinator organizes the distribution and reports back, with photographs where they can be taken."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "../reports/2022.html",
+        "label": "2022 distribution report",
+        "note": "110 families in Daikundi; package contents and $54 per family."
+      },
+      {
+        "url": "../reports/2021.html",
+        "label": "2021 distribution report",
+        "note": "80 families in Miramor district."
+      },
+      {
+        "url": "../reports/2020.html",
+        "label": "2020 distribution report",
+        "note": "Care packages in Shahristan and cash assistance in Kabul."
+      },
+      {
+        "url": "../reports/2023.html",
+        "label": "2023 project brief",
+        "note": "The planned food package, itemized."
+      }
+    ],
+    "note": "The 2023 figures are planned amounts; no completion update has been supplied. Household counts are not added together across years. Photographs are from Dost’s archive and are not assigned a year."
+  },
+  {
+    "id": "medical-support",
+    "title": "Medical support",
+    "eyebrow": "Area of support · 03",
+    "area": "Medical support",
+    "description": "Financial assistance with treatment, medication and other medical expenses.",
+    "bodyHeading": "Help with the cost of care.",
+    "metrics": [
+      [
+        "2025",
+        "Most detailed record of medical support"
+      ],
+      [
+        "7",
+        "Families supported that year"
+      ],
+      [
+        "≈ $4,496",
+        "Direct family support in 2025"
+      ]
+    ],
+    "paragraphs": [
+      "Medical support is given as financial assistance to a household, toward the cost of treatment, doctor visits or medication.",
+      "The 2025 distribution report is the fullest account. Of the seven families supported, several received help with surgery, doctor visits or ongoing medication.",
+      "Because treatment and medication continue over time, the 2025 report does not give an exact allocation for each family. Earlier plans also made room for medical costs: the 2023 project brief intended any contributions left after the food distribution for medication."
+    ],
+    "sections": [
+      {
+        "heading": "How it is reported",
+        "items": [
+          "Support is described by kind, not by person. Individual families are not described on this site.",
+          "Amounts are given for the year as a whole where a per-family figure would be misleading."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "../reports/2025.html",
+        "label": "2025 distribution report",
+        "note": "Seven families, with the costs paid from donations shown separately."
+      },
+      {
+        "url": "../reports/2023.html",
+        "label": "2023 project brief",
+        "note": "Planned use of additional contributions for medication."
+      }
+    ],
+    "note": "≈ marks an approximate amount. The 2025 figure is all direct family support for the year, of which medical costs are a part; the report does not separate them."
+  },
+  {
     "id": "afghan-girls-build",
     "title": "Afghan Girls Build",
     "eyebrow": "Education project · Historical archive",
@@ -46,6 +245,8 @@
         "note": "Public project page supplied by Dost."
       }
     ],
-    "note": "Historical program record compiled from the original website and public Facebook page. Current enrollment and the schedule of any future cohorts have not been confirmed."
+    "note": "Historical program record compiled from the original website and public Facebook page. Current enrollment and the schedule of any future cohorts have not been confirmed.",
+    "bodyHeading": "Opening a path into programming.",
+    "area": "Women’s education"
   }
 ]

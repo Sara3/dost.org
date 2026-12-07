@@ -3,25 +3,54 @@
     "id": "sara-daqiq",
     "name": "Sara Daqiq",
     "role": "Executive Director",
-    "image": "api/headshots/sara.png",
-    "width": 1024,
-    "height": 1024,
+    "image": "assets/team/sara-daqiq.jpg",
+    "width": 800,
+    "height": 800,
     "linkedin": "https://www.linkedin.com/in/saradaqiq",
     "paragraphs": [
-      "Sara Daqiq brings a background in teaching, software engineering and technical leadership to her role as Dost’s Executive Director. Her experience spans privacy technology, API platforms and curriculum development.",
-      "She has held software architecture and senior engineering roles, with experience at Uber, Okta and Harvard Extension School. Her work combines building technology with making technical subjects accessible to learners.",
-      "At Dost, that combination of education and technology informs a commitment to women’s learning and support for families in Afghanistan."
+      "Sara Daqiq started Dost to help families back home in Afghanistan, and has led it as Executive Director since June 2023. She oversees fundraising, coordination with Dost’s Country Coordinator in Afghanistan, and the annual reports that account for each distribution.",
+      "Dost’s public record begins in 2018 with an Eid appeal among friends and family. Each year since has added a record to the archive, from support for eight families in 2018 to food packages for 110 families in Daikundi in 2022.",
+      "Sara is a software engineer. At Okta, from 2017 to 2020, she worked on the identity standards OAuth 2.0, OpenID Connect and SCIM and spoke at eight industry conferences, including Oktane18 and Silicon Valley Code Camp. At Uber, from 2020 to 2024, she built privacy systems, including its Privacy Center. She has taught graduate software design at Harvard Extension School and is the founder of Grail.",
+      "She holds a master’s degree in computer science from Harvard Extension School and a bachelor’s degree from Georgetown College, and is a member of the OpenID Foundation’s AI Identity Management Community Group."
     ],
-    "sourceNote": "Adapted from the original Dost biography at commit 1be8975. Public LinkedIn profile reviewed September 30, 2026; some employment details are not exposed in the public view. Current employer and tenure are not asserted."
+    "sourceNote": "Role, career and education from Sara Daqiq’s current résumé and public LinkedIn profile, December 2026; conference talks confirmed on the organizers’ pages. The opening line and quotation are from her letter to supporters about the 2025 distribution. Portrait: see imageSource.",
+    "imageOriginal": "api/headshots/sara.png",
+    "facts": [
+      [
+        "At Dost",
+        "Executive Director since June 2023"
+      ],
+      [
+        "Leads",
+        "Fundraising, local coordination and donor reporting"
+      ],
+      [
+        "Background",
+        "Software engineering in identity and privacy: Okta, Uber"
+      ],
+      [
+        "Teaching",
+        "Graduate software design, Harvard Extension School"
+      ],
+      [
+        "Education",
+        "Master’s in computer science, Harvard Extension School; bachelor’s, Georgetown College"
+      ]
+    ],
+    "quote": {
+      "text": "Your support doesn’t just fund a project; it restores hope for real families trying to rebuild their lives.",
+      "context": "From her letter to supporters about the 2025 distribution"
+    },
+    "imageSource": "Existing repository portrait (api/headshots/sara.png), optimized. To be replaced by the LinkedIn profile photo with: python3 scripts/optimize_images.py portrait sara-daqiq PATH"
   },
   {
     "id": "ahmad-zia-arman",
     "anchor": "country-coordinator",
     "name": "Ahmad Zia Arman",
     "role": "Country Coordinator · Afghanistan",
-    "image": "assets/ahmad-zia-arman-headshot.png",
-    "width": 1122,
-    "height": 1402,
+    "image": "assets/team/ahmad-zia-arman.jpg",
+    "width": 640,
+    "height": 800,
     "paragraphs": [
       "Ahmad Zia Arman coordinates Dost’s work in Afghanistan. He receives donated funds sent for local assistance, coordinates their distribution to people in need, and reports back to the organization on how support is delivered.",
       "His role connects local distribution with Dost’s organizing team, keeping the receipt of funds, delivery of assistance and reporting connected."
@@ -40,13 +69,14 @@
         "Provides updates to Dost on the distribution of assistance."
       ]
     ],
-    "sourceNote": "Full name, country role and responsibilities supplied directly by the organization owner. No earlier education, employment or personal biography has been supplied."
+    "sourceNote": "Full name, country role and responsibilities supplied directly by the organization owner. No earlier education, employment or personal biography has been supplied.",
+    "imageOriginal": "assets/ahmad-zia-arman-headshot.png"
   },
   {
     "id": "shakiba-daqiq",
     "name": "Shakiba Daqiq",
     "role": "Chief Technology Officer",
-    "image": "api/headshots/shakiba.jpg",
+    "image": "assets/team/shakiba-daqiq.jpg",
     "width": 600,
     "height": 600,
     "linkedin": "https://www.linkedin.com/in/shakibadaqiq",
@@ -55,6 +85,7 @@
       "Her academic background includes computer science at Wellesley College and coursework at MIT. During her studies, she taught programming to students in Afghanistan and worked with local coordinators on classes and the distribution of funds.",
       "As a founding engineer of Afghan Girls Build, she helped establish a programming boot camp that supported students in building projects and pursuing internships. Her work also includes mentoring aspiring technologists."
     ],
-    "sourceNote": "Adapted from the original Dost biography at commit 1be8975. Public LinkedIn profile reviewed September 30, 2026, confirming Wellesley College and Afghan Girls Build. MIT coursework is described in the original biography; no MIT degree is claimed."
+    "sourceNote": "Adapted from the original Dost biography at commit 1be8975. Public LinkedIn profile reviewed September 30, 2026, confirming Wellesley College and Afghan Girls Build. MIT coursework is described in the original biography; no MIT degree is claimed.",
+    "imageOriginal": "api/headshots/shakiba.jpg"
   }
 ]
