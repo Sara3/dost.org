@@ -136,7 +136,7 @@ python3 scripts/optimize_images.py portrait sara-daqiq ~/Downloads/linkedin-phot
 python3 scripts/build.py
 ```
 
-The first command resizes the photo, removes its metadata and records the new size in `content/team.json`. The portrait appears on the team card, the profile dialog, the profile page, the homepage note and Our story. Running `python3 scripts/optimize_images.py` with no arguments refreshes every portrait, the gallery thumbnails in `assets/gallery/thumbs/` and the link-preview image `assets/social-card.jpg`.
+The first command resizes the photo, removes its metadata and records the new size in `content/team.json`. Sara Daqiq’s portrait is her LinkedIn profile photo, installed this way on December 7, 2026; the earlier photograph remains, unused, at `api/headshots/sara.png`. The portrait appears on the team card, the profile dialog, the profile page, the homepage note and Our story. Running `python3 scripts/optimize_images.py` with no arguments refreshes every portrait, the gallery thumbnails in `assets/gallery/thumbs/` and the link-preview image `assets/social-card.jpg`.
 
 ### Map
 
@@ -150,8 +150,7 @@ The first command resizes the photo, removes its metadata and records the new si
 
 ### Still open
 
-1. Sara’s portrait is still the earlier photograph. The LinkedIn profile photo could not be fetched automatically; replace it with the command above.
-2. The five Medium reports, the Zeffy page and the Partiful pages were not re-read for this revision. Figures from them are unchanged from the September 2026 summaries.
-3. Photographs of classes show students who can be recognised. No new ones were added; see `docs/photo-review.md` for the decision that is the owner’s to make.
-4. Legal name, EIN and the date of tax exemption are still to confirm before a footer line or a tax-deductibility statement is added.
-5. No detail of current literacy classes has been published. The 2025 letter names them as a focus; locations, numbers and dates are not on record here.
+1. The five Medium reports, the Zeffy page and the Partiful pages were not re-read for this revision. Figures from them are unchanged from the September 2026 summaries.
+2. Photographs of classes show students who can be recognised. No new ones were added; see `docs/photo-review.md` for the decision that is the owner’s to make.
+3. Legal name, EIN and the date of tax exemption are still to confirm before a footer line or a tax-deductibility statement is added.
+4. No detail of current literacy classes has been published. The 2025 letter names them as a focus; locations, numbers and dates are not on record here.

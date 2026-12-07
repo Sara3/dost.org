@@ -13,8 +13,7 @@
       "Sara is a software engineer. At Okta, from 2017 to 2020, she worked on the identity standards OAuth 2.0, OpenID Connect and SCIM and spoke at eight industry conferences, including Oktane18 and Silicon Valley Code Camp. At Uber, from 2020 to 2024, she built privacy systems, including its Privacy Center. She has taught graduate software design at Harvard Extension School and is the founder of Grail.",
       "She holds a master’s degree in computer science from Harvard Extension School and a bachelor’s degree from Georgetown College, and is a member of the OpenID Foundation’s AI Identity Management Community Group."
     ],
-    "sourceNote": "Role, career and education from Sara Daqiq’s current résumé and public LinkedIn profile, December 2026; conference talks confirmed on the organizers’ pages. The opening line and quotation are from her letter to supporters about the 2025 distribution. Portrait: see imageSource.",
-    "imageOriginal": "api/headshots/sara.png",
+    "sourceNote": "Role, career and education from Sara Daqiq’s current résumé and public LinkedIn profile, December 2026; conference talks confirmed on the organizers’ pages. The opening line and quotation are from her letter to supporters about the 2025 distribution. Portrait: her LinkedIn profile photo, which she supplied on December 7, 2026.",
     "facts": [
       [
         "At Dost",
@@ -41,7 +40,7 @@
       "text": "Your support doesn’t just fund a project; it restores hope for real families trying to rebuild their lives.",
       "context": "From her letter to supporters about the 2025 distribution"
     },
-    "imageSource": "Existing repository portrait (api/headshots/sara.png), optimized. To be replaced by the LinkedIn profile photo with: python3 scripts/optimize_images.py portrait sara-daqiq PATH"
+    "imageSource": "LinkedIn profile photo, supplied by Sara Daqiq on December 7, 2026"
   },
   {
     "id": "ahmad-zia-arman",

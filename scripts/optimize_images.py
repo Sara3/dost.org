@@ -1,8 +1,10 @@
 """Optimise team portraits and gallery thumbnails. Requires Pillow; originals are never changed.
 
   python3 scripts/optimize_images.py                       refresh every portrait and gallery thumbnail
-  python3 scripts/optimize_images.py portrait ID SOURCE    replace one person's portrait, e.g.
-  python3 scripts/optimize_images.py portrait sara-daqiq ~/Downloads/linkedin.jpg
+  python3 scripts/optimize_images.py portrait ID SOURCE [NOTE]    replace one person's portrait, e.g.
+  python3 scripts/optimize_images.py portrait sara-daqiq ~/Downloads/linkedin.jpg "LinkedIn profile photo"
+
+A replaced portrait is kept as it is on later refreshes; the others are rebuilt from their originals.
 
 Portraits are written to assets/team/ID.jpg (long edge capped at 800 px, metadata removed) and the
 size recorded in content/team.json. Run python3 scripts/build.py afterwards.
@@ -81,19 +83,22 @@ def social_card():
 def main(arguments):
     team = json.loads(TEAM.read_text())
     if arguments[:1] == ['portrait']:
-        if len(arguments) != 3:
-            sys.exit('Usage: python3 scripts/optimize_images.py portrait ID SOURCE')
+        if len(arguments) not in (3, 4):
+            sys.exit('Usage: python3 scripts/optimize_images.py portrait ID SOURCE [NOTE]')
         person = next((p for p in team if p['id'] == arguments[1]), None)
         source = Path(arguments[2]).expanduser()
         if person is None or not source.is_file():
             sys.exit(f'Unknown person id or missing file. Ids: {", ".join(p["id"] for p in team)}')
-        portrait(person, source, f'Supplied file {source.name}')
+        portrait(person, source, arguments[3] if len(arguments) == 4 else f'Supplied file {source.name}')
+        # The supplied file is now the portrait of record; a refresh must not rebuild it from the old original.
+        person.pop('imageOriginal', None)
         write_json(TEAM, team)
         return
     for person in team:
-        original = ROOT / person.get('imageOriginal', person['image'])
-        person.setdefault('imageOriginal', str(original.relative_to(ROOT)))
-        portrait(person, original)
+        if person.get('imageOriginal') and (ROOT / person['imageOriginal']).is_file():
+            portrait(person, ROOT / person['imageOriginal'])
+        else:
+            print(f'{person["name"]}: kept {person["image"]}')
     write_json(TEAM, team)
     thumbnails()
     social_card()
