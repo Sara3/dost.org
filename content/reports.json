@@ -14,15 +14,6 @@
       "The latest completed distribution report in this archive covers 2025. It provides a record of how contributions from that year were used."
     ],
     "timelineLabel": "In progress",
-    "record": {
-      "status": "progress",
-      "households": null,
-      "unit": "",
-      "funds": "Collected during Ramadan; no total published here",
-      "where": "Afghanistan",
-      "short": "In progress",
-      "brief": "In progress"
-    },
     "facts": [
       [
         "Record",
@@ -71,14 +62,6 @@
       "The report does not provide exact allocations per family because support included ongoing treatment and medication. The figures here preserve that distinction rather than implying a complete family-by-family accounting."
     ],
     "note": "This summary covers the 2025 distribution, although the source was published in February 2026. Amounts marked ≈ are approximate. Individual families are not described on this page.",
-    "record": {
-      "status": "completed",
-      "households": 7,
-      "unit": "families",
-      "funds": "$5,226 raised · ≈ $4,496 to families",
-      "where": "Includes Daikundi and Kabul",
-      "short": "7 families"
-    },
     "facts": [
       [
         "Record",
@@ -124,7 +107,8 @@
           "role": "cost2"
         }
       ],
-      "note": "Amounts marked ≈ are approximate. Other event costs were paid by the organizers and are not part of the $5,226."
+      "note": "Amounts marked ≈ are approximate. Other event costs were paid by the organizers and are not part of the $5,226.",
+      "feature": true
     },
     "sections": [
       {
@@ -154,15 +138,6 @@
       "This update has been added to the archive to document that year’s work and explain how the campaign was supported."
     ],
     "note": "Retrospective update, added in September 2026 based on the account provided by Dost. No fundraising amount or recipient count is stated in this record.",
-    "record": {
-      "status": "none",
-      "households": null,
-      "unit": "",
-      "funds": "Not published",
-      "where": "Not stated",
-      "short": "No figures published",
-      "brief": "No figures"
-    },
     "facts": [
       [
         "Record",
@@ -263,15 +238,6 @@
         "note": "The year-specific project page is the source for this plan; the parent page uses a different general description."
       }
     ],
-    "record": {
-      "status": "planned",
-      "households": 100,
-      "unit": "households",
-      "funds": "$107 planned per food package",
-      "where": "Shahristan, Daikundi",
-      "short": "Plan: 100 households",
-      "brief": "Plan"
-    },
     "facts": [
       [
         "Record",
@@ -346,14 +312,6 @@
         "caption": "Sara Daqiq and Zia Arman · Facebook updates dated April 1, 2022. Screenshot supplied by Dost."
       }
     ],
-    "record": {
-      "status": "completed",
-      "households": 110,
-      "unit": "families",
-      "funds": "$6,000 sent · $54 per family",
-      "where": "Daikundi",
-      "short": "110 families"
-    },
     "facts": [
       [
         "Record",
@@ -426,14 +384,6 @@
       }
     ],
     "sourcePublished": "May 9, 2021",
-    "record": {
-      "status": "completed",
-      "households": 80,
-      "unit": "families",
-      "funds": "Not stated in the completion update",
-      "where": "Miramor district, Daikundi",
-      "short": "80 families"
-    },
     "facts": [
       [
         "Record",
@@ -493,15 +443,6 @@
         "note": "Created May 3, 2020. This is the appeal; the Medium report is the later distribution account."
       }
     ],
-    "record": {
-      "status": "completed",
-      "households": 44,
-      "unit": "households",
-      "funds": "$5,000 to Shahristan · $1,805.09 in Kabul",
-      "where": "Shahristan, Daikundi, and Kabul",
-      "short": "44 households",
-      "countNote": "Care-package account in Shahristan; households receiving cash in Kabul are not counted."
-    },
     "facts": [
       [
         "Record",
@@ -569,15 +510,6 @@
       "The original report lists individual allocations. This summary does not infer a final household count or a reconciled distribution total from the incomplete replacement-family details."
     ],
     "note": "Funds received are distinct from the amount ultimately distributed. See the original report for the listed allocations.",
-    "record": {
-      "status": "none",
-      "households": null,
-      "unit": "",
-      "funds": "$1,031.59 received, including a family gift",
-      "where": "Afghanistan",
-      "short": "No reconciled count",
-      "brief": "No count"
-    },
     "facts": [
       [
         "Record",
@@ -640,14 +572,6 @@
         ]
       }
     ],
-    "record": {
-      "status": "completed",
-      "households": 8,
-      "unit": "families",
-      "funds": "$1,300 reported distributed",
-      "where": "Afghanistan",
-      "short": "8 families"
-    },
     "facts": [
       [
         "Record",

@@ -9,10 +9,11 @@ Every new statement on the site and where it comes from. “Reports file” mean
 | 9 years on the public record | Home, Impact | One record per year, 2018–2026, in the reports file |
 | 6 completed distribution reports | Home, Impact | 2018, 2019, 2020, 2021, 2022 and 2025 are typed `report` in the reports file |
 | 110 families in a single report, the highest count on record (Daikundi, April 2022) | Home, Impact, timeline | 2022 record; Dari field post in `assets/records/2022/` |
-| 2 provinces named: Daikundi and Kabul | Home, Impact | 2020, 2021, 2022, 2023 and 2025 records |
-| 44 households (2020) covers the Shahristan care packages only | Chart, table | 2020 record |
-| 100 households (2023) is a planned target | Chart, table, examples | 2023 project brief |
-| $54 per family; one bag of flour, one bag of rice, one container of oil | 2022 report, food page, examples | Dari field post, April 1, 2022 |
+| 3 areas of support | Home, Impact | The three areas the site has always named: women’s education, food and basic needs, medical support |
+| 86 per cent of what was raised in 2025 went directly to families | Impact, donor questions | 2025 record: ≈ $4,496 of $5,226 |
+| 44 households (2020): the Shahristan care packages | Impact | 2020 record |
+| $107 planned food package (2023), shown as a planned figure | Impact | 2023 project brief |
+| $54 per family; one bag of flour, one bag of rice, one container of oil | 2022 report, food page, Impact, Get involved | Dari field post, April 1, 2022 |
 | One bag of flour, one bag of rice, one container of oil per family (2021) | 2021 report, food page | Dari field post, May 28, 2021 |
 | “one of the most remote places in the world” | Home, Impact, Our story, 2022 report | Sara Daqiq’s post of April 1, 2022, in `assets/records/2022/` |
 | 2025: event expenses of about $1,500, of which about $600 came from donations | 2025 report | Sara Daqiq’s letter to supporters about the 2025 distribution |
@@ -23,6 +24,10 @@ Every new statement on the site and where it comes from. “Reports file” mean
 | Sara Daqiq, Executive Director since June 2023 | Timeline, profile, Our story | Her current résumé and public LinkedIn profile |
 | Ramadan gatherings on March 14, 2025 and March 14, 2026 | Get involved, timeline | Partiful links already on the site |
 | Dost is the Dari word for friend | Our story, donor questions | Common Dari and Persian usage (دوست) |
+
+## Removed in this revision
+
+The year-by-year chart, the map highlighting Daikundi and Kabul, the full year table and the reading rules were taken off the site at the owner’s direction. The reports name those two provinces because that is where families in need were identified, not because support is limited to them. Every year’s record remains in `reports/`.
 
 ## The need
 

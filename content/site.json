@@ -16,9 +16,9 @@
       "detail": "The highest count on record · Daikundi, April 2022"
     },
     {
-      "value": "2",
-      "label": "provinces named in our reports",
-      "detail": "Daikundi and Kabul"
+      "value": "3",
+      "label": "areas of support",
+      "detail": "Women’s education, food and basic needs, medical support"
     }
   ],
   "founder": {
@@ -49,7 +49,7 @@
     {
       "year": "2019",
       "title": "Food packages and cash, household by household",
-      "text": "The second Eid appeal funds food packages and cash assistance. Families on a waiting list are supported when two intended recipients cannot be reached.",
+      "text": "The 2019 Eid appeal funds food packages and cash assistance. Families on a waiting list are supported when two intended recipients cannot be reached.",
       "href": "reports/2019.html",
       "link": "2019 report"
     },
@@ -103,36 +103,6 @@
       "link": "2026 update"
     }
   ],
-  "places": [
-    {
-      "id": "AF.DK",
-      "name": "Daikundi",
-      "aka": "Also written Daykundi",
-      "text": "A mountainous province in central Afghanistan. Reports name Shahristan district (2020 care packages and the 2023 plan) and Miramor district (2021), and record food packages for 110 families in the province in 2022.",
-      "years": [
-        2020,
-        2021,
-        2022,
-        2025
-      ]
-    },
-    {
-      "id": "AF.KB",
-      "name": "Kabul",
-      "aka": "Capital province",
-      "text": "Cash assistance during the 2020 lockdown and support with medical treatment in 2025. Under the 2023 plan, food was to be bought in Kabul and transported to Daikundi.",
-      "years": [
-        2020,
-        2025
-      ],
-      "label": "side"
-    }
-  ],
-  "placeQuote": {
-    "text": "one of the most remote places in the world",
-    "attribution": "Sara Daqiq, April 1, 2022",
-    "href": "reports/2022.html"
-  },
   "need": [
     {
       "value": "21.9 million",
@@ -206,27 +176,77 @@
   "ways": [
     {
       "title": "Give once or monthly",
-      "text": "Make a one-time gift or set up monthly support. Payments are processed by Givebutter.",
-      "href": "donate.html",
-      "link": "Donate"
+      "text": "Make a one-time gift or set up monthly support. In 2022, $54 provided one family with a bag of flour, a bag of rice and cooking oil.",
+      "actions": [
+        {
+          "label": "Donate",
+          "href": "donate.html",
+          "primary": true
+        }
+      ]
     },
     {
       "title": "Ask your employer to match",
-      "text": "Many workplaces match employees’ charitable gifts. Ask whether yours does, then contact Dost for the organization details your employer requests.",
-      "href": "contact.html",
-      "link": "Request organization details"
+      "text": "Many workplaces match employees’ charitable gifts, which can double what yours provides.",
+      "steps": [
+        "Check your employer’s giving or matching portal.",
+        "Email us for the organization details the portal asks for.",
+        "Submit your gift for matching."
+      ],
+      "actions": [
+        {
+          "label": "Email us for matching details",
+          "primary": true,
+          "mailto": {
+            "subject": "Employer matching details",
+            "body": "Hello Dost team,\n\nMy employer matches charitable gifts. Please send the organization details I need to submit a match.\n\nMy employer:\n\nThank you."
+          }
+        }
+      ]
     },
     {
       "title": "Help at a Ramadan gathering",
       "text": "Supporters gather for iftar in San Francisco during Ramadan. You can volunteer at the event or contribute food.",
-      "href": "contact.html",
-      "link": "Offer to help"
+      "actions": [
+        {
+          "label": "Offer to help",
+          "primary": true,
+          "mailto": {
+            "subject": "Helping at the next Ramadan gathering",
+            "body": "Hello Dost team,\n\nI would like to help at the next Ramadan gathering.\n\nI can (keep what applies): volunteer at the event / contribute food\n\nThank you."
+          }
+        },
+        {
+          "label": "Tell me when it is announced",
+          "mailto": {
+            "subject": "Next Ramadan gathering",
+            "body": "Hello Dost team,\n\nPlease let me know when the next Ramadan gathering is announced.\n\nThank you."
+          }
+        }
+      ]
     },
     {
-      "title": "Share a report",
-      "text": "Each record states what is documented for its year and names its source. Send one to someone who might give.",
-      "href": "reports/index.html",
-      "link": "Browse the reports"
+      "title": "Share Dost",
+      "text": "Dost began among friends and family. Pass it on to one person who would care.",
+      "actions": [
+        {
+          "label": "Share the site",
+          "primary": true,
+          "share": true
+        },
+        {
+          "label": "WhatsApp",
+          "href": "https://wa.me/?text=Dost%20supports%20women%E2%80%99s%20education%20and%20families%E2%80%99%20basic%20needs%20in%20Afghanistan%3A%20https%3A//dostforgood.org/"
+        },
+        {
+          "label": "Email",
+          "mailto": {
+            "to": "",
+            "subject": "Dost: support for families in Afghanistan",
+            "body": "I thought you would want to see this. Dost supports women’s education and families’ basic needs in Afghanistan.\n\nhttps://dostforgood.org/"
+          }
+        }
+      ]
     }
   ],
   "gatherings": [
@@ -245,54 +265,6 @@
       "url": "https://partiful.com/e/FpdCN9VsM3NM3NyAMmSJ"
     }
   ],
-  "examples": [
-    {
-      "year": 2018,
-      "value": "$1,300",
-      "label": "reported distributed among eight families",
-      "text": "Food packages of rice, flour, oil and macaroni for six families, and cash assistance for two more.",
-      "status": "Completed distribution"
-    },
-    {
-      "year": 2020,
-      "value": "≈ $114",
-      "label": "planned per household for a care package",
-      "text": "The plan was adjusted to this amount so that more families in Shahristan could be included.",
-      "status": "Planned amount, 2020 distribution"
-    },
-    {
-      "year": 2022,
-      "value": "$54",
-      "label": "per family, as stated in the field update",
-      "text": "One bag of flour, one bag of rice and one container of cooking oil for each of 110 families in Daikundi.",
-      "status": "Completed distribution"
-    },
-    {
-      "year": 2023,
-      "value": "$107",
-      "label": "planned cost of one food package",
-      "text": "21 kg of rice, 84 kg of flour, 10 liters of cooking oil and 14 kg of pasta, intended to help a family of four for about a month.",
-      "status": "Planned figure"
-    }
-  ],
-  "reading": [
-    {
-      "title": "No lifetime total",
-      "text": "The annual figures count different things: families, households, money sent, money distributed. They are shown year by year and are not added together."
-    },
-    {
-      "title": "Plans are not results",
-      "text": "The 2023 figures come from a fundraising plan. No completion record has been supplied, so they are shown separately from completed distributions."
-    },
-    {
-      "title": "A blank is a blank",
-      "text": "2019 has no reconciled household count, 2024 has no published figures, and 2026 is still being distributed. Those years show no household count."
-    },
-    {
-      "title": "Summaries, not audits",
-      "text": "These pages summarize Dost’s own reports and records. They are not audited financial statements."
-    }
-  ],
   "faq": [
     {
       "q": "How can I donate?",
@@ -303,12 +275,12 @@
       "a": "Contributions support food assistance, medical expenses, education and household needs. Fundraising and transaction costs may apply; the <a href=\"{P}reports/2025.html\">2025 distribution report</a> separates reported expenses from family support."
     },
     {
-      "q": "Does every dollar reach families?",
-      "a": "Not always, and our reports say so. In 2025, about $600 in event ingredients and $130 in platform fees were paid from the $5,226 raised, leaving about $4,496 for family support. The organizers paid the venue, supplies and most ingredients themselves."
+      "q": "How much of my gift reaches families?",
+      "a": "In 2025, about 86 per cent of the $5,226 raised went directly to family support. About $600 in event ingredients and $130 in platform fees were paid from donations, and the organizers paid the venue, supplies and most ingredients themselves. See <a href=\"{P}reports/2025.html\">the 2025 report</a>."
     },
     {
       "q": "Where does Dost work?",
-      "a": "Our reports name Daikundi province, including Shahristan and Miramor districts, and Kabul. See <a href=\"{P}impact.html#where\">where support has reached</a>."
+      "a": "Dost’s support is not limited to one part of Afghanistan. Past reports name Daikundi, including Shahristan and Miramor districts, and Kabul, because that is where families in need were identified. Each <a href=\"{P}reports/index.html\">annual record</a> says where its support went."
     },
     {
       "q": "Who coordinates the work in Afghanistan?",
@@ -316,7 +288,7 @@
     },
     {
       "q": "Why are some years marked as plans or updates?",
-      "a": "A year is called a distribution report only when a completed distribution was reported. The 2023 record is a fundraising plan, 2024 is a retrospective update on a private campaign, and the 2026 distribution is still in progress. <a href=\"{P}impact.html#reading\">How to read the record.</a>"
+      "a": "A year is called a distribution report only when a completed distribution was reported. The 2023 record is a fundraising plan, 2024 is a retrospective update on a private campaign, and the 2026 distribution is still in progress. <a href=\"{P}reports/index.html\">Browse every record.</a>"
     },
     {
       "q": "Can my employer match my gift?",
@@ -329,6 +301,60 @@
     {
       "q": "What does “Dost” mean?",
       "a": "Dost is the Dari word for friend."
+    }
+  ],
+  "delivered": [
+    {
+      "year": 2025,
+      "value": "7 families",
+      "label": "Medical care, schooling and essentials",
+      "text": "Surgery and doctor visits, ongoing medication, children’s schooling, food and daily essentials."
+    },
+    {
+      "year": 2022,
+      "value": "110 families",
+      "label": "Food packages in Daikundi",
+      "text": "A bag of flour, a bag of rice and cooking oil for each family, ahead of Ramadan."
+    },
+    {
+      "year": 2021,
+      "value": "80 families",
+      "label": "Food packages in Miramor district",
+      "text": "Flour, rice and cooking oil for each family in Daikundi province."
+    },
+    {
+      "year": 2020,
+      "value": "44 households",
+      "label": "Care packages during the lockdown",
+      "text": "Care packages in Shahristan during the COVID-19 lockdown, with cash assistance in Kabul."
+    },
+    {
+      "year": 2019,
+      "value": "Food & cash",
+      "label": "Eid Gift 2019",
+      "text": "Eid food packages and cash assistance, allocated household by household."
+    },
+    {
+      "year": 2018,
+      "value": "8 families",
+      "label": "The first appeal on record",
+      "text": "Food packages for six families and cash assistance for two more."
+    }
+  ],
+  "gifts": [
+    {
+      "year": 2022,
+      "value": "$54",
+      "label": "provided one family’s food package",
+      "text": "One bag of flour, one bag of rice and one container of cooking oil, as stated in the 2022 field update.",
+      "status": "2022 · Completed distribution"
+    },
+    {
+      "year": 2023,
+      "value": "$107",
+      "label": "planned for a month of staples",
+      "text": "21 kg of rice, 84 kg of flour, 10 liters of cooking oil and 14 kg of pasta for a family of four, under the 2023 plan.",
+      "status": "2023 · Planned figure"
     }
   ]
 }

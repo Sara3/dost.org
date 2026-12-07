@@ -12,13 +12,13 @@ The downloadable website includes optimized media and the updater, with empty ye
 
 ## Organization
 
-- `index.html` — homepage: at-a-glance figures, gallery, areas of work, the year-by-year chart, annual reports, map, the need, a note from the Executive Director, ways to help, team and donor questions.
+- `index.html` — homepage: at-a-glance figures, gallery, areas of work, annual reports, how a donation reaches families, the need, a note from the Executive Director, ways to help, team and donor questions.
 - `about.html` — Our story: how Dost began, a 2017–2026 timeline, how a gift reaches a family, and the team. Edit `content/about.html`.
-- `impact.html` — the record year by year: chart, full table, money breakdowns, dated examples, map, and the rules for reading the numbers. Edit `content/impact.html`.
-- `get-involved.html` — ways to give and help, and the Ramadan gatherings. Edit `content/get-involved.html`.
+- `impact.html` — what support has delivered: the six completed distributions, where the 2025 money went, and what a gift has provided. Edit `content/impact.html`.
+- `get-involved.html` — four things a visitor can do from the page: give, request employer-matching details, offer to help at a Ramadan gathering, share the site. Edit `content/get-involved.html`.
 - `programs/` — one page per area of work (women’s education, food & basic needs, medical support) plus the Afghan Girls Build project record, all from `content/programs.json`.
-- `content/site.json` — shared content: at-a-glance figures, timeline, places, the four “need” figures with their sources, ways to help, dated examples, reading rules and donor questions.
-- `content/map.json` — province outlines for the locator map (see “Map” below). `scripts/visuals.py` draws the chart, bars, map, timeline and flow.
+- `content/site.json` — shared content: at-a-glance figures, timeline, completed distributions, the four “need” figures with their sources, ways to help with their email and share actions, dated gift figures and donor questions.
+- `scripts/visuals.py` draws the money bars, timeline and gift flow.
 - `donate.html` — one-time and recurring giving through the embedded Givebutter form.
 - `content/donate.html` — editable donation-page introduction, photo and reporting information.
 - `reports/` — annual archive and one page per year, 2018–2026.
@@ -111,13 +111,12 @@ The site keeps its design and its sourcing rules and adds depth. Nothing was add
 
 | Addition | Where | Source of the facts |
 | --- | --- | --- |
-| At-a-glance figures | Home, Impact | Counted from `content/reports.json`: 9 yearly records, 6 completed distribution reports, 110 families in 2022, 2 provinces named |
-| Year-by-year chart and table | Home, Impact | The `record` object on each year in `content/reports.json`. Completed distributions and the one planned target use different marks; years without a count show none |
-| Money breakdowns | Impact, 2025 and 2020 reports | The `breakdown` object on those years. 2025: ≈ $4,496 + ≈ $600 + $130 = $5,226 |
-| Locator map | Home, Impact | Places already named in the reports |
+| At-a-glance figures | Home, Impact | Counted from `content/reports.json`: 9 yearly records, 6 completed distribution reports, 110 families in 2022, 3 areas of support |
+| Completed distributions | Impact | The six years typed `report` in `content/reports.json`, each card linking to its record. Plans and updates are named in one line beneath, with a link to the archive |
+| Money breakdowns | Impact (2025), 2025 and 2020 reports | The `breakdown` object on those years. 2025: ≈ $4,496 + ≈ $600 + ≈ $130 = $5,226, so 86 per cent went directly to families |
 | “The need, in four figures” | Home | UN OCHA, IPC (via UN News), FEWS NET and UNESCO (via UNAMA); each links to its page and carries its date |
 | Note from the Executive Director | Home, Our story, profile | Sara Daqiq’s letter to supporters about the 2025 distribution |
-| Ways to help | Home, Get involved | The same letter: workplace matching, volunteering at the gathering, contributing food |
+| Ways to help, as actions | Home, Get involved | The same letter: workplace matching, volunteering at the gathering, contributing food. Each card opens a prepared email, the donation page or the share sheet |
 | Area pages | `programs/` | Existing report summaries, regrouped by kind of support |
 | 2025 support by kind | 2025 report, education and medical pages | The letter. Individual families are not described |
 | $54 per family, package contents | 2021 and 2022 reports | The Dari field posts in `assets/records/` |
@@ -138,9 +137,9 @@ python3 scripts/build.py
 
 The first command resizes the photo, removes its metadata and records the new size in `content/team.json`. Sara Daqiq’s portrait is her LinkedIn profile photo, installed this way on December 7, 2026; the earlier photograph remains, unused, at `api/headshots/sara.png`. The portrait appears on the team card, the profile dialog, the profile page, the homepage note and Our story. Running `python3 scripts/optimize_images.py` with no arguments refreshes every portrait, the gallery thumbnails in `assets/gallery/thumbs/` and the link-preview image `assets/social-card.jpg`.
 
-### Map
+### The test every addition has to pass
 
-`content/map.json` holds simplified province outlines derived from Natural Earth data as packaged in Datamaps 0.5.9 (MIT licence). That source labels Daykundi and Panjshir with their pre-2004 parent provinces; both are relabelled by position. Only Daikundi and Kabul are highlighted, because those are the provinces the reports name.
+The owner’s rule, set in December 2026: each page and each element must strengthen what a visitor sees, or give them something they can do. On that test the year-by-year chart, the map of two provinces, the year table and the “how to read the record” notes were removed. Dost’s support is not limited to the provinces its reports happen to name, and a count of families does not compare a food package with a surgery. The complete record, including plans and unfinished years, stays in `reports/`.
 
 ### Checks run on this revision
 

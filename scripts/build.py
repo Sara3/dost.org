@@ -4,7 +4,8 @@ from html import escape as e
 import json
 import zipfile
 import hashlib
-from visuals import record_chart, record_table, breakdown, locator_map, timeline, flow
+from urllib.parse import quote
+from visuals import breakdown, timeline, flow
 
 ROOT = Path(__file__).resolve().parent.parent
 REPORTS = json.loads((ROOT / 'content/reports.json').read_text())
@@ -29,7 +30,6 @@ ARCHIVE_RANGE = f'{min(r["year"] for r in REPORTS)}–{max(r["year"] for r in RE
 TEAM = json.loads((ROOT / 'content/team.json').read_text())
 PROGRAMS = json.loads((ROOT / 'content/programs.json').read_text())
 SITE = json.loads((ROOT / 'content/site.json').read_text())
-MAP = json.loads((ROOT / 'content/map.json').read_text())
 SITE_URL = 'https://dostforgood.org'
 SOCIAL_IMAGE = 'assets/social-card.jpg'
 PEOPLE = {person['id']: person for person in TEAM}
@@ -58,7 +58,7 @@ def header(p='',current=''):
  <nav class="nav" id="navigation" aria-label="Main navigation">{links}</nav>
  <a class="button small" href="{p}{DONATE}">Donate {ARROW}</a><button class="menu-toggle" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">Menu</button></div></header>'''
 def footer(p=''):
- return f'''<footer class="footer"><div class="container"><h2 class="sr-only">Site links</h2><div class="footer-main"><div class="footer-brand">{brand(p)}<p>A grassroots commitment to women’s education and families’ basic needs in Afghanistan.</p></div><div><h3>Explore Dost</h3><div class="footer-links"><a href="{p}index.html#work">Our work</a><a href="{p}impact.html">Impact, year by year</a><a href="{p}reports/index.html">Annual reports</a><a href="{p}about.html">Our story</a><a href="{p}index.html#team">Our team</a></div></div><div><h3>Take part</h3><div class="footer-links"><a href="{p}{DONATE}">Donate</a><a href="{p}get-involved.html">Ways to help</a><a href="{p}get-involved.html#gatherings">Ramadan gatherings</a><a href="{p}index.html#questions">Donor questions</a></div></div><div><h3>Stay connected</h3><div class="footer-links"><a href="{p}contact.html">Contact the team</a><a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a><a href="{p}downloads/dost-report-archive.zip" download>Download report summaries ↓</a><a href="{p}privacy.html">Privacy</a></div></div></div><div class="footer-bottom"><span>© 2026 Dost. A 501(c)(3) nonprofit organization.</span><span>San Francisco · Afghanistan</span></div></div></footer>'''
+ return f'''<footer class="footer"><div class="container"><h2 class="sr-only">Site links</h2><div class="footer-main"><div class="footer-brand">{brand(p)}<p>A grassroots commitment to women’s education and families’ basic needs in Afghanistan.</p></div><div><h3>Explore Dost</h3><div class="footer-links"><a href="{p}index.html#work">Our work</a><a href="{p}impact.html">What support has delivered</a><a href="{p}reports/index.html">Annual reports</a><a href="{p}about.html">Our story</a><a href="{p}index.html#team">Our team</a></div></div><div><h3>Take part</h3><div class="footer-links"><a href="{p}{DONATE}">Donate</a><a href="{p}get-involved.html">Ways to help</a><a href="{p}get-involved.html#gatherings">Ramadan gatherings</a><a href="{p}index.html#questions">Donor questions</a></div></div><div><h3>Stay connected</h3><div class="footer-links"><a href="{p}contact.html">Contact the team</a><a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a><a href="{p}downloads/dost-report-archive.zip" download>Download report summaries ↓</a><a href="{p}privacy.html">Privacy</a></div></div></div><div class="footer-bottom"><span>© 2026 Dost. A 501(c)(3) nonprofit organization.</span><span>San Francisco · Afghanistan</span></div></div></footer>'''
 def cta(p=''):
  return f'''<section class="cta"><div class="container cta-inner"><div><p class="eyebrow">Support our work</p><h2>Help fund essential assistance.</h2><p>Your contribution supports food, medical care and education costs<br>for families in Afghanistan.</p></div><div class="cta-actions"><a class="button light" href="{p}{DONATE}">Give once or monthly {ARROW}</a><a href="https://sadaqiq0.medium.com/eid-gift-2025-5b5ec5480628">Read our latest distribution report ↗</a></div></div></section>'''
 PAGES=[]
@@ -175,27 +175,43 @@ def founder_note(p=''):
  return f'''<div class="founder-layout">{portrait_figure(sara,p)}<div class="founder-copy"><p class="eyebrow">From our Executive Director</p><blockquote><p>“{e(founder["quote"])}”</p><footer>{e(founder["context"])}</footer></blockquote>{paragraphs}<div class="actions"><a class="text-link" href="{p}team/sara-daqiq.html">Read Sara’s profile <span aria-hidden="true">→</span></a><a class="text-link" href="{p}about.html">Our story <span aria-hidden="true">→</span></a></div></div></div>'''
 def need_grid():
  return '<div class="need-grid">'+''.join(f'<article><p class="need-value">{e(item["value"])}</p><p class="need-text">{e(item["text"])}</p><p class="need-source"><a href="{e(item["url"])}">{e(item["source"])}</a><span>{e(item["date"])}</span></p></article>' for item in SITE['need'])+'</div>'
+def action_link(action,p='',button=False):
+ style='button' if button else 'text-link'
+ if action.get('share'):
+  return f'<button type="button" class="{style}" data-share data-share-url="{SITE_URL}/" data-share-title="Dost" data-share-text="Dost supports women’s education and families’ basic needs in Afghanistan.">{e(action["label"])} <span aria-hidden="true">↗</span></button>'
+ if action.get('mailto'):
+  message=action['mailto']
+  href=f'mailto:{message.get("to",CONTACT_EMAIL)}?subject={quote(message["subject"])}&body={quote(message["body"])}'
+ else:
+  href=action['href'] if action['href'].startswith('http') else p+action['href']
+ return f'<a class="{style}" href="{e(href)}">{e(action["label"])} <span aria-hidden="true">{"↗" if href.startswith("http") else "→"}</span></a>'
 def ways_grid(p=''):
- return '<div class="ways-grid">'+''.join(f'<article><span class="focus-index" aria-hidden="true">{i:02}</span><h3>{e(item["title"])}</h3><p>{e(item["text"])}</p><a class="text-link" href="{p}{e(item["href"])}">{e(item["link"])} <span aria-hidden="true">→</span></a></article>' for i,item in enumerate(SITE['ways'],1))+'</div>'
-def places(p=''):
+ return '<div class="ways-grid">'+''.join(f'<article><span class="focus-index" aria-hidden="true">{i:02}</span><h3>{e(item["title"])}</h3><p>{e(item["text"])}</p>{action_link(item["actions"][0],p)}</article>' for i,item in enumerate(SITE['ways'],1))+'</div>'
+def act_grid(p=''):
  cards=[]
- for place in SITE['places']:
-  years=''.join(f'<a href="{p}reports/{year}.html">{year}</a>' for year in place['years'])
-  cards.append(f'<article><p class="eyebrow">{e(place["aka"])}</p><h3>{e(place["name"])}</h3><p>{e(place["text"])}</p><p class="place-years"><span>In the record</span>{years}</p></article>')
- quote=SITE['placeQuote']
- return f'<div class="places-layout">{locator_map(MAP,SITE["places"],p)}<div class="places-cards">{"".join(cards)}<blockquote class="place-quote"><p>“{e(quote["text"])}”</p><footer><a href="{p}{e(quote["href"])}">{e(quote["attribution"])}</a></footer></blockquote></div></div>'
+ for i,item in enumerate(SITE['ways'],1):
+  steps='<ol>'+''.join(f'<li>{e(step)}</li>' for step in item['steps'])+'</ol>' if item.get('steps') else ''
+  actions=''.join(action_link(action,p,button=bool(action.get('primary'))) for action in item['actions'])
+  status='<p class="act-status" role="status" aria-live="polite" data-share-status></p>' if any(action.get('share') for action in item['actions']) else ''
+  cards.append(f'<article class="act"><span class="focus-index" aria-hidden="true">{i:02}</span><h3>{e(item["title"])}</h3><p>{e(item["text"])}</p>{steps}<div class="act-actions">{actions}</div>{status}</article>')
+ return '<div class="act-grid">'+''.join(cards)+'</div>'
+def delivered(p=''):
+ return '<div class="examples-grid is-delivered">'+''.join(f'<a class="example is-done" href="{p}reports/{item["year"]}.html"><span class="example-year">{item["year"]} · Distribution report</span><strong>{e(item["value"])}</strong><span class="example-label">{e(item["label"])}</span><span class="example-text">{e(item["text"])}</span></a>' for item in SITE['delivered'])+'</div>'
+def gifts(p=''):
+ return '<div class="examples-grid is-pair">'+''.join(f'<a class="example is-{"plan" if "Planned" in item["status"] else "done"}" href="{p}reports/{item["year"]}.html"><span class="example-year">{e(item["status"])}</span><strong>{e(item["value"])}</strong><span class="example-label">{e(item["label"])}</span><span class="example-text">{e(item["text"])}</span></a>' for item in SITE['gifts'])+'</div>'
+def split_feature():
+ r=next(r for r in REPORTS if r.get('breakdown',{}).get('feature'))
+ parts=r['breakdown']['parts']
+ share=round(parts[0]['amount']/sum(part['amount'] for part in parts)*100)
+ return f'<div class="split-feature"><div><p class="eyebrow">{r["year"]} · Where the money went</p><p class="split-stat">{share}%</p><p class="split-lead">of what was raised in {r["year"]} went directly to families.</p></div><div class="split-card">{breakdown(r["breakdown"],"h2")}<a class="text-link" href="reports/{r["year"]}.html">Read the {r["year"]} report <span aria-hidden="true">→</span></a></div></div>'
 def gatherings():
  rows=''.join(f'<a class="gathering-year" href="{e(item["url"])}"><span class="gathering-year-number">{e(item["year"])}</span><span class="gathering-detail"><strong>{e(item["title"])}</strong><time datetime="{e(item["datetime"])}">{e(item["date"])}</time></span><span aria-hidden="true">↗</span></a>' for item in SITE['gatherings'])
  return f'<div class="gathering-archive" aria-labelledby="gathering-title"><h3 id="gathering-title">Ramadan gatherings</h3><p class="gathering-location">Past events · San Francisco</p>{rows}</div>'
 def faq(p='',only=None):
  items=[item for i,item in enumerate(SITE['faq']) if only is None or i in only]
  return '<div class="questions">'+''.join(f'<details><summary>{e(item["q"])}</summary><p>{item["a"].replace("{DONATE}",p+DONATE).replace("{P}",p)}</p></details>' for item in items)+'</div>'
-def examples(p=''):
- return '<div class="examples-grid">'+''.join(f'<a class="example is-{"plan" if item["status"].startswith("Planned") else "done"}" href="{p}reports/{item["year"]}.html"><span class="example-year">{item["year"]} · {e(item["status"])}</span><strong>{e(item["value"])}</strong><span class="example-label">{e(item["label"])}</span><span class="example-text">{e(item["text"])}</span></a>' for item in SITE['examples'])+'</div>'
 def cards(items,name):
  return f'<div class="{name}">'+''.join(f'<article><h3>{e(item["title"])}</h3><p>{e(item["text"])}</p></article>' for item in items)+'</div>'
-def breakdowns():
- return ''.join(f'<div class="split-card"><p class="eyebrow">{r["year"]} · {e(r["label"])}</p>{breakdown(r["breakdown"],"h3")}<a class="text-link" href="reports/{r["year"]}.html">Read the {r["year"]} report <span aria-hidden="true">→</span></a></div>' for r in REPORTS if r.get('breakdown'))
 def area_links(p=''):
  return ''.join(f'<article><span class="focus-index" aria-hidden="true">{i:02}</span><h3>{e(program["title"])}</h3><p>{e(program["description"])}</p><a href="{p}programs/{program["id"]}.html">Explore {e(program["title"].lower())} <span aria-hidden="true">↗</span></a></article>' for i,program in enumerate((x for x in PROGRAMS if x["eyebrow"].startswith("Area")),1))
 def fill(template,p=''):
@@ -212,20 +228,17 @@ def fill(template,p=''):
   '{{FOUNDER}}':founder_note,
   '{{NEED}}':need_grid,
   '{{WAYS}}':ways_grid,
-  '{{PLACES}}':places,
   '{{GATHERINGS}}':gatherings,
   '{{FAQ}}':faq,
   '{{FAQ_GIVING}}':lambda:faq(only=(0,1,2,6,7)),
-  '{{EXAMPLES}}':examples,
+  '{{DELIVERED}}':delivered,
+  '{{GIFTS}}':gifts,
+  '{{SPLIT_FEATURE}}':split_feature,
+  '{{ACTIONS}}':act_grid,
   '{{AREAS}}':area_links,
-  '{{RECORD_CHART}}':lambda:record_chart(REPORTS,table=False),
-  '{{RECORD_CHART_FULL}}':lambda:record_chart(REPORTS,heading='h2',table=False),
-  '{{RECORD_TABLE}}':lambda:record_table(REPORTS),
-  '{{BREAKDOWNS}}':breakdowns,
   '{{TIMELINE}}':lambda:timeline(SITE['timeline']),
   '{{FLOW}}':lambda:flow(SITE['flow']),
   '{{PRINCIPLES}}':lambda:cards(SITE['principles'],'principles'),
-  '{{READING}}':lambda:cards(SITE['reading'],'reading-grid'),
   '{{CONTACT_EMAIL}}':CONTACT_EMAIL,
   '{{FOUNDER_QUOTE}}':e(SITE['founder']['quote']),
   '{{FOUNDER_CONTEXT}}':e(SITE['founder']['context']),
@@ -238,8 +251,8 @@ home=fill('content/home.html')
 (ROOT/'index.html').write_text(page('Women’s education and essential support in Afghanistan',home,path='index.html'))
 for name,title,description,current in [
  ('about','Our story','Dost’s record begins with an Eid appeal for four families in 2018. How donations reach families in Afghanistan, and who leads the work.','about'),
- ('impact','Impact, year by year','Families reached, funds reported and places named in every Dost record from 2018 to 2026, with plans kept apart from completed distributions.','impact'),
- ('get-involved','Get involved','Give once or monthly, ask your employer to match, help at a Ramadan gathering in San Francisco, or share a report.','involved')]:
+ ('impact','What your support has delivered','Food packages, cash, medical care and school costs for families in Afghanistan: every completed Dost distribution since 2018, each linked to its report.','impact'),
+ ('get-involved','Get involved','Give once or monthly, have your gift matched by your employer, help at a Ramadan gathering in San Francisco, or share Dost with a friend.','involved')]:
  (ROOT/f'{name}.html').write_text(page(title,fill(f'content/{name}.html'),description=description,path=f'{name}.html',current=current))
 (ROOT/'team').mkdir(exist_ok=True)
 for person in TEAM:
