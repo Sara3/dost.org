@@ -1,5 +1,148 @@
 [
   {
+    "id": "food-and-basic-needs",
+    "title": "Food & basic needs",
+    "eyebrow": "Area of support · 01",
+    "area": "Food & basic needs",
+    "description": "Food packages, groceries and financial assistance that help families meet essential household needs.",
+    "bodyHeading": "Staple food, delivered close to home.",
+    "image": {
+      "src": "api/content/images/5.jpg",
+      "width": 2048,
+      "height": 921,
+      "alt": "A wide view of a blue truck beside long rows of white sacks and yellow oil containers, with people gathered around and mountains behind.",
+      "caption": "Food packages set out around a truck on a mountain plateau in Afghanistan"
+    },
+    "metrics": [
+      [
+        "110",
+        "Families in the April 2022 distribution"
+      ],
+      [
+        "3 staples",
+        "Flour, rice and cooking oil in each package"
+      ],
+      [
+        "$54",
+        "Per family in 2022"
+      ]
+    ],
+    "paragraphs": [
+      "Food packages appear in every completed distribution from 2018 to 2022, alongside cash assistance in 2018, 2019 and 2020. The reports run from eight families in 2018 to 110 families in Daikundi in 2022.",
+      "The packages are built around staples. The 2018 report lists rice, flour, oil and macaroni. The field updates for 2021 and 2022 describe one bag of flour, one bag of rice and one container of cooking oil for each family.",
+      "Some support has been given as cash. In 2020, during the COVID-19 lockdown, $1,805.09 was distributed as cash assistance in Kabul alongside care packages in Shahristan."
+    ],
+    "sections": [
+      {
+        "heading": "What a package has contained",
+        "table": {
+          "headers": [
+            "Year",
+            "Contents",
+            "Distribution"
+          ],
+          "rows": [
+            [
+              "2018",
+              "Rice, flour, oil and macaroni",
+              "Six families"
+            ],
+            [
+              "2021",
+              "One bag each of flour and rice, one container of cooking oil",
+              "80 families"
+            ],
+            [
+              "2022",
+              "One bag each of flour and rice, one container of cooking oil",
+              "110 families"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "How a distribution is organized",
+        "items": [
+          "Funds are raised ahead of Ramadan or Eid and sent to Afghanistan.",
+          "Supplies are bought in Afghanistan and brought to the distribution area.",
+          "Our Country Coordinator organizes the distribution and reports back, with photographs where they can be taken."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "../reports/2022.html",
+        "label": "2022 distribution report",
+        "note": "110 families in Daikundi; package contents and $54 per family."
+      },
+      {
+        "url": "../reports/2021.html",
+        "label": "2021 distribution report",
+        "note": "80 families in Miramor district."
+      },
+      {
+        "url": "../reports/2020.html",
+        "label": "2020 distribution report",
+        "note": "Care packages in Shahristan and cash assistance in Kabul."
+      }
+    ],
+    "note": "",
+    "proof": "In April 2022, 110 families in Daikundi each received flour, rice and cooking oil."
+  },
+  {
+    "id": "medical-support",
+    "title": "Medical support",
+    "eyebrow": "Area of support · 02",
+    "area": "Medical support",
+    "description": "Financial assistance with treatment, medication and other medical expenses.",
+    "bodyHeading": "Help with the cost of care.",
+    "paragraphs": [
+      "Medical support is given as financial assistance to a household, toward the cost of treatment, doctor visits or medication.",
+      "The 2025 distribution report is the fullest account. Of the seven families supported, several received help with surgery, doctor visits or ongoing medication.",
+      "Because treatment and medication continue over time, the 2025 report gives the total for the year rather than an amount for each family."
+    ],
+    "sections": [
+      {
+        "heading": "Privacy comes first",
+        "items": [
+          "Support is described by kind, not by person.",
+          "We do not publish details that could identify a family."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "../reports/2025.html",
+        "label": "2025 distribution report",
+        "note": "Seven families, with the costs paid from donations shown separately."
+      }
+    ],
+    "note": "",
+    "proof": "In 2025, support for seven families included surgery, doctor visits and ongoing medication."
+  },
+  {
+    "id": "womens-education",
+    "title": "Women’s education",
+    "eyebrow": "Area of support · 03",
+    "area": "Women’s education",
+    "description": "Help with children’s school costs today, and literacy classes as our current focus.",
+    "bodyHeading": "Learning as a lasting form of support.",
+    "paragraphs": [
+      "Education support has so far been help with school costs, given as part of direct family support. In 2025, support for seven families included children’s schooling.",
+      "In her letter to supporters about the 2025 distribution, Executive Director Sara Daqiq named literacy classes, together with direct support to families, as Dost’s main focus. We will report on the classes here as they take place."
+    ],
+    "sections": [],
+    "sources": [
+      {
+        "url": "../reports/2025.html",
+        "label": "2025 distribution report",
+        "note": "School costs within support for seven families, and the letter naming literacy classes."
+      }
+    ],
+    "note": "",
+    "proof": "In 2025, family support included children’s schooling. Literacy classes are our current focus."
+  },
+  {
     "id": "afghan-girls-build",
     "title": "Afghan Girls Build",
     "eyebrow": "Education project · Historical archive",
@@ -46,6 +189,9 @@
         "note": "Public project page supplied by Dost."
       }
     ],
-    "note": "Historical program record compiled from the original website and public Facebook page. Current enrollment and the schedule of any future cohorts have not been confirmed."
+    "note": "Historical program record compiled from the original website and public Facebook page. Current enrollment and the schedule of any future cohorts have not been confirmed.",
+    "bodyHeading": "Opening a path into programming.",
+    "area": "Women’s education",
+    "page": false
   }
 ]

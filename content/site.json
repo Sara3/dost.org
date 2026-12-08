@@ -1,0 +1,273 @@
+{
+  "founder": {
+    "quote": "Your support doesn’t just fund a project; it restores hope for real families trying to rebuild their lives.",
+    "attribution": "Sara Daqiq",
+    "role": "Executive Director",
+    "context": "From her letter to supporters about the 2025 distribution",
+    "paragraphs": [
+      "Sara Daqiq started Dost to help families back home in Afghanistan. It began in 2018 as an Eid appeal among friends and family, first for four families and then for eight.",
+      "Dost was incorporated as a nonprofit in 2023, and Sara has led it as Executive Director since June of that year. She oversees fundraising, coordination with our Country Coordinator in Afghanistan, and the reports that account for each distribution."
+    ]
+  },
+  "timeline": [
+    {
+      "year": "2018",
+      "title": "An Eid gift for four families becomes eight",
+      "text": "An appeal shared with friends on June 4 sets out to help four families. Food packages and cash reach eight.",
+      "href": "reports/2018.html",
+      "link": "2018 report"
+    },
+    {
+      "year": "2019",
+      "title": "Food packages and cash, household by household",
+      "text": "The Eid appeal funds food packages and cash assistance. When two families cannot be reached, families on the waiting list are supported instead.",
+      "href": "reports/2019.html",
+      "link": "2019 report"
+    },
+    {
+      "year": "2020",
+      "title": "Support through the COVID-19 lockdown",
+      "text": "$5,000 goes to care packages for 44 households in Shahristan district, and $1,805.09 to cash assistance in Kabul.",
+      "href": "reports/2020.html",
+      "link": "2020 report"
+    },
+    {
+      "year": "2021",
+      "title": "80 families in Miramor",
+      "text": "Flour, rice and cooking oil reach 80 families in Miramor district, Daikundi. The appeal had planned for 60.",
+      "href": "reports/2021.html",
+      "link": "2021 report"
+    },
+    {
+      "year": "2022",
+      "title": "110 families in Daikundi",
+      "text": "$6,000 is sent ahead of Ramadan. The field report of April 1 records food packages for 110 families, at $54 each.",
+      "href": "reports/2022.html",
+      "link": "2022 report"
+    },
+    {
+      "year": "2023",
+      "title": "Dost becomes a public charity",
+      "text": "Dost is incorporated as a California nonprofit on April 4, and the IRS recognizes it as a 501(c)(3) public charity from that date. Sara Daqiq becomes Executive Director in June. The Ramadan appeal that year is for food packages in Shahristan.",
+      "href": "accountability.html",
+      "link": "Legal status"
+    },
+    {
+      "year": "2024",
+      "title": "Giving among friends and family",
+      "text": "Friends and family contribute directly, without a public appeal."
+    },
+    {
+      "year": "2025",
+      "title": "A Ramadan gathering in San Francisco",
+      "text": "Supporters meet for iftar in San Francisco on March 14. Seven families receive support with medical care, schooling, food and daily essentials.",
+      "href": "reports/2025.html",
+      "link": "2025 report"
+    },
+    {
+      "year": "2026",
+      "title": "A second gathering",
+      "text": "Funds are raised during Ramadan, with a San Francisco iftar on March 14. The distribution report will follow."
+    }
+  ],
+  "need": [
+    {
+      "value": "21.9 million",
+      "text": "people in Afghanistan, about 45 percent of the population, were projected to need humanitarian assistance in 2026.",
+      "source": "UN OCHA, Humanitarian Needs and Response Plan 2026",
+      "date": "December 2025",
+      "url": "https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-needs-and-response-plan-2026-december-2025"
+    },
+    {
+      "value": "15.9 million",
+      "text": "people, more than 32 percent of the population, were facing crisis-level or worse food insecurity in autumn 2026. The projection for the winter that follows is 19.2 million.",
+      "source": "IPC analysis, reported by UN News",
+      "date": "October 2026",
+      "url": "https://news.un.org/en/story/2026/10/1168605"
+    }
+  ],
+  "flow": [
+    {
+      "title": "You give",
+      "text": "Once or monthly, through our donation page. Givebutter handles the payment and emails your receipt."
+    },
+    {
+      "title": "Funds are sent",
+      "text": "Dost sends the pooled gifts to Afghanistan for the next distribution."
+    },
+    {
+      "title": "Coordinated locally",
+      "text": "Ahmad Zia Arman, our Country Coordinator, receives the funds and organizes the distribution."
+    },
+    {
+      "title": "Families receive support",
+      "text": "Food packages, or financial help with medical care, school fees and household needs."
+    },
+    {
+      "title": "Reported back",
+      "text": "Our coordinator reports back, and Dost publishes what was delivered."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Dost recognized by the IRS?",
+      "a": "Yes. Dost is a 501(c)(3) public charity, EIN 92-3493451, incorporated in California in April 2023. You can confirm this yourself on the <a href=\"https://apps.irs.gov/app/eos/\">IRS Tax Exempt Organization Search</a>."
+    },
+    {
+      "q": "Is my gift tax-deductible?",
+      "a": "Gifts to Dost are tax-deductible in the United States to the extent allowed by law. Dost is listed in IRS Publication 78 as eligible to receive tax-deductible contributions. Our EIN is 92-3493451."
+    },
+    {
+      "q": "How much of my gift reaches families?",
+      "a": "Our principle is a penny in, a penny out: the goal is that 100% of what we raise goes to families, and the organizers pay Dost’s costs themselves wherever they can. When a cost does come out of donations, the report for that year itemizes it, as <a href=\"{P}reports/2025.html\">the 2025 report</a> does."
+    },
+    {
+      "q": "How does support reach families in Afghanistan?",
+      "a": "Dost sends the funds to Ahmad Zia Arman, our Country Coordinator in Afghanistan. He coordinates the distribution and reports back, and Dost publishes the result. <a href=\"{P}accountability.html#how\">Follow a gift, step by step.</a>"
+    },
+    {
+      "q": "Where does Dost work?",
+      "a": "Wherever in Afghanistan families in need are identified. Reports so far name Daikundi province, including Shahristan and Miramor districts, and Kabul. Each <a href=\"{P}reports/index.html\">report</a> says where its support went."
+    },
+    {
+      "q": "Will I get a receipt?",
+      "a": "Yes. Givebutter, our donation platform, emails a receipt when your gift goes through. If you need a copy, <a href=\"{P}contact.html\">write to us</a> with the date of your gift and the email address you used."
+    },
+    {
+      "q": "Can my employer match my gift?",
+      "a": "Many employers match charitable gifts. Their portal will ask for our legal name and EIN: Dost, 92-3493451. If you cannot find us there, <a href=\"{P}contact.html\">write to us</a> and we will help."
+    },
+    {
+      "q": "What does “Dost” mean?",
+      "a": "Dost is the Dari word for friend."
+    }
+  ],
+  "delivered": [
+    {
+      "year": 2025,
+      "value": "Medical care and schooling",
+      "label": "Direct support for seven families",
+      "text": "Surgery and doctor visits, ongoing medication, children’s schooling, food and daily essentials.",
+      "meta": "2025 · Daikundi and Kabul"
+    },
+    {
+      "year": 2022,
+      "value": "110 families",
+      "label": "Food packages in Daikundi",
+      "text": "A bag of flour, a bag of rice and cooking oil for each family, ahead of Ramadan. $54 per family.",
+      "meta": "April 2022 · Daikundi"
+    },
+    {
+      "year": 2021,
+      "value": "80 families",
+      "label": "Food packages in Miramor district",
+      "text": "Flour, rice and cooking oil for each family. The appeal had planned for 60.",
+      "meta": "May 2021 · Daikundi"
+    },
+    {
+      "year": 2020,
+      "value": "44 households",
+      "label": "Care packages during the lockdown",
+      "text": "Care packages in Shahristan during the COVID-19 lockdown, with cash assistance for households in Kabul.",
+      "meta": "2020 · Daikundi and Kabul"
+    },
+    {
+      "year": 2019,
+      "value": "8 families",
+      "label": "Food packages and cash",
+      "text": "When two families could not be reached, families on the waiting list were supported instead.",
+      "meta": "2019 · Eid appeal"
+    },
+    {
+      "year": 2018,
+      "value": "8 families",
+      "label": "The first distribution",
+      "text": "Food packages for six families and cash assistance for two more.",
+      "meta": "2018 · Eid appeal"
+    }
+  ],
+  "total": {
+    "perHousehold": 7,
+    "counted": {
+      "tag": "Counted",
+      "label": "families supported across {n} distributions since 2018",
+      "detail": "{sum}, from the {n} reports",
+      "link": "Check the count"
+    },
+    "estimate": {
+      "tag": "Estimated",
+      "label": "people in those families",
+      "detail": "At {per} people per family, as in our 2020 report",
+      "link": "How we estimate"
+    },
+    "method": {
+      "title": "How we count",
+      "counted": "{total} adds up the families counted in the {n} distribution reports: {years}.",
+      "estimated": "About {people} is an estimate, not a count. {total} families at {per} people each comes to {product}. We round down to stay cautious, because a family helped in two years is counted twice. {Per} is the figure our 2020 report used, and the household size commonly used for aid planning in Afghanistan.",
+      "source": {
+        "label": "Afghanistan Cash and Voucher Working Group, October 2023 (PDF)",
+        "url": "https://fscluster.org/sites/default/files/documents/endorsed_ammended_meb_guidance_october_2023_afghanistan_cvwg2.pdf"
+      },
+      "leftOut": "The cash support in Kabul in {y2020} has no count of families. Years without a published distribution report add nothing.",
+      "repeat": "A family helped in two different years counts twice, so the number of different families may be lower."
+    }
+  },
+  "numbers": [
+    {
+      "value": "$54",
+      "label": "paid for one family’s food package in 2022",
+      "detail": "A bag of flour, a bag of rice and cooking oil",
+      "href": "reports/2022.html",
+      "link": "2022 report",
+      "tag": "Reported"
+    }
+  ],
+  "trust": [
+    {
+      "k": "A penny in, a penny out",
+      "v": "Our goal: 100% of what we raise goes to families"
+    },
+    {
+      "k": "Tax-exempt",
+      "v": "501(c)(3) public charity · EIN 92-3493451"
+    },
+    {
+      "k": "On the ground",
+      "v": "Ahmad Zia Arman, our Country Coordinator in Afghanistan"
+    },
+    {
+      "k": "Verify",
+      "v": "Check our status with the IRS",
+      "href": "accountability.html#verify"
+    }
+  ],
+  "otherWays": [
+    {
+      "title": "Have your gift matched",
+      "text": "Many employers match charitable gifts. Their portal will ask for our legal name and EIN: Dost, 92-3493451. If you cannot find us there, write to us and we will help.",
+      "action": {
+        "label": "Email us about matching",
+        "mailto": {
+          "subject": "Employer matching",
+          "body": "Hello Dost team,\n\nMy employer matches charitable gifts and I would like help submitting a match.\n\nMy employer:\n\nThank you."
+        }
+      }
+    },
+    {
+      "title": "Join the Ramadan gathering",
+      "text": "Since 2025, supporters have met for iftar in San Francisco during Ramadan to fund the year’s distribution. You can attend, volunteer or contribute food.",
+      "action": {
+        "label": "Ask about the next gathering",
+        "mailto": {
+          "subject": "Next Ramadan gathering",
+          "body": "Hello Dost team,\n\nPlease let me know when the next Ramadan gathering is announced.\n\nI would like to (keep what applies): attend / volunteer / contribute food\n\nThank you."
+        }
+      }
+    }
+  ],
+  "featured": [
+    2022,
+    2021,
+    2020
+  ]
+}

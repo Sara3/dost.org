@@ -232,3 +232,18 @@ document.querySelectorAll('[data-report-carousel]').forEach(carousel=>{
  carousel.querySelectorAll('[data-report-controls]').forEach(control=>control.hidden=false);
  update(0);
 });
+
+// Share buttons use the device's share sheet where there is one, and copy the link otherwise.
+document.querySelectorAll('[data-share]').forEach(button=>{
+ const status=button.closest('article')?.querySelector('[data-share-status]');
+ button.addEventListener('click',async()=>{
+  const data={title:button.dataset.shareTitle,text:button.dataset.shareText,url:button.dataset.shareUrl};
+  if(navigator.share){try{await navigator.share(data);}catch(error){}return;}
+  try{
+   await navigator.clipboard.writeText(data.url);
+   if(status)status.textContent='Link copied. Paste it into a message.';else button.firstChild.textContent='Link copied ';
+  }catch(error){
+   location.href=`mailto:?subject=${encodeURIComponent(data.title)}&body=${encodeURIComponent(data.text+' '+data.url)}`;
+  }
+ });
+});

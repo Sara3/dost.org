@@ -13,14 +13,34 @@
       "This entry records the current stage of the 2026 campaign. A final account of the distribution is not yet available.",
       "The latest completed distribution report in this archive covers 2025. It provides a record of how contributions from that year were used."
     ],
-    "timelineLabel": "In progress"
+    "timelineLabel": "In progress",
+    "facts": [
+      [
+        "Record",
+        "Update on a distribution still in progress"
+      ],
+      [
+        "Fundraising",
+        "Ramadan 2026, including a San Francisco iftar on March 14"
+      ],
+      [
+        "Status",
+        "Funds collected; distribution under way"
+      ],
+      [
+        "Still to come",
+        "A final distribution account"
+      ]
+    ],
+    "page": false,
+    "brief": "Funds were raised during Ramadan, including a San Francisco iftar on March 14. The distribution report will be published when the distribution is complete."
   },
   {
     "year": 2025,
     "title": "Medical care, school costs, and daily expenses",
     "type": "report",
     "label": "Distribution report",
-    "description": "Support for seven families, including medical care, education, food, and daily essentials.",
+    "description": "Support for seven families, including households in Daikundi and Kabul, with medical care, education, food, and daily essentials.",
     "source": "https://sadaqiq0.medium.com/eid-gift-2025-5b5ec5480628",
     "sourceLabel": "Read the original report",
     "published": "February 24, 2026",
@@ -38,12 +58,74 @@
         "Families supported"
       ]
     ],
+    "counted": {
+      "n": 7,
+      "unit": "families"
+    },
     "paragraphs": [
-      "In 2025, the community raised $5,226. The report describes support for seven families in Afghanistan, with needs ranging from medical treatment and ongoing medication to education, food, and basic household expenses.",
-      "Approximately $600 in event ingredient costs and $130 in platform fees were paid from donations, leaving approximately $4,496 for family support. The organizers covered the venue, supplies, most ingredients, and money-transfer costs themselves.",
-      "The report does not provide exact allocations per family because support included ongoing treatment and medication. The figures here preserve that distinction rather than implying a complete family-by-family accounting."
+      "In 2025, the community raised $5,226 through a Ramadan appeal and an iftar gathering in San Francisco. The report describes support for seven families, including households in Daikundi and Kabul, with needs ranging from medical treatment and ongoing medication to education, food, and basic household expenses.",
+      "The gathering’s food and event expenses came to about $1,500. The organizer paid as much of that as she could herself. About $600 in ingredient costs and $130 in platform fees were paid from donations, leaving about $4,496 for family support.",
+      "Because support included ongoing treatment and medication, the report gives the total for the year rather than an amount for each family."
     ],
-    "note": "This summary covers the 2025 distribution, although the source was published in February 2026. Amounts marked ≈ are approximate."
+    "note": "Amounts marked ≈ are approximate. The report was published in February 2026.",
+    "facts": [
+      [
+        "Where",
+        "Includes households in Daikundi and Kabul"
+      ],
+      [
+        "Support",
+        "Medical care, school costs, food and daily essentials"
+      ],
+      [
+        "Raised",
+        "$5,226 through the Ramadan 2025 appeal; iftar gathering on March 14"
+      ],
+      [
+        "Published",
+        "February 24, 2026"
+      ]
+    ],
+    "breakdown": {
+      "title": "Where the $5,226 went",
+      "total": "$5,226 raised",
+      "parts": [
+        {
+          "label": "Direct family support",
+          "amount": 4496,
+          "display": "≈ $4,496",
+          "role": "main"
+        },
+        {
+          "label": "Event ingredients paid from donations",
+          "amount": 600,
+          "display": "≈ $600",
+          "role": "cost"
+        },
+        {
+          "label": "Platform fees",
+          "amount": 130,
+          "display": "≈ $130",
+          "role": "cost2"
+        }
+      ],
+      "note": "Amounts marked ≈ are approximate. Dost’s goal is that everything raised goes to families; in 2025, part of the gathering’s food and the platform fees were paid from donations. The organizer paid the rest of the event’s costs herself, and they are not part of the $5,226.",
+      "feature": true
+    },
+    "sections": [
+      {
+        "heading": "Who the support reached",
+        "paragraphs": [
+          "Seven families received support, including households in Daikundi and Kabul. It covered children’s schooling, surgery and doctor visits, ongoing medication, and food and daily essentials. Individual circumstances are not described here, to protect the families’ privacy."
+        ]
+      },
+      {
+        "heading": "Looking ahead",
+        "paragraphs": [
+          "The 2025 letter to supporters names literacy classes and direct support to families as Dost’s current focus, and invites supporters to help at the next Ramadan gathering through workplace matching, volunteering or contributing food."
+        ]
+      }
+    ]
   },
   {
     "year": 2024,
@@ -57,7 +139,23 @@
       "The campaign was organized internally, without a public fundraising appeal. Because contributions came directly from friends and family, Dost did not publish a public annual report at the time.",
       "This update has been added to the archive to document that year’s work and explain how the campaign was supported."
     ],
-    "note": "Retrospective update, added in September 2026 based on the account provided by Dost. No fundraising amount or recipient count is stated in this record."
+    "note": "Retrospective update, added in September 2026 based on the account provided by Dost. No fundraising amount or recipient count is stated in this record.",
+    "facts": [
+      [
+        "Record",
+        "Retrospective update, added September 2026"
+      ],
+      [
+        "Campaign",
+        "Private, among friends and family"
+      ],
+      [
+        "Figures",
+        "No amount or recipient count published"
+      ]
+    ],
+    "page": false,
+    "brief": "Friends and family gave directly, without a public appeal. No public report was published."
   },
   {
     "year": 2023,
@@ -123,7 +221,8 @@
               "One household package",
               "$107"
             ]
-          ]
+          ],
+          "total": true
         }
       },
       {
@@ -142,7 +241,31 @@
         "label": "View the parent Operation Food Drive campaign",
         "note": "The year-specific project page is the source for this plan; the parent page uses a different general description."
       }
-    ]
+    ],
+    "facts": [
+      [
+        "Record",
+        "Project brief: a plan, not a completion report"
+      ],
+      [
+        "Where",
+        "Shahristan district, Daikundi"
+      ],
+      [
+        "Plan",
+        "Food packages for 100 households, 150 if funds allowed"
+      ],
+      [
+        "Platform",
+        "Zeffy"
+      ],
+      [
+        "Still to come",
+        "A distribution update"
+      ]
+    ],
+    "page": false,
+    "brief": "Dost was incorporated as a nonprofit in April. The Ramadan appeal, Project Food Drive, was for food packages in Shahristan district, Daikundi. A distribution report was not published."
   },
   {
     "year": 2022,
@@ -150,34 +273,41 @@
     "type": "report",
     "label": "Distribution report",
     "description": "An April 2022 field update documents food packages for 110 families in Daikundi, Afghanistan.",
-    "note": "Prepared from the dated Facebook record supplied by Dost. The English summary also draws on the accompanying Dari field report. The $6,000 is the reported amount sent; the post does not provide a complete expense reconciliation.",
+    "note": "Source: public Facebook posts by Sara Daqiq and Ahmad Zia Arman, April 1, 2022. The field report is in Dari; this page summarizes it in English.",
     "published": "April 1, 2022",
     "metrics": [
       [
         "110",
-        "Families reported supported"
+        "Families received food packages"
       ],
       [
-        "Daikundi",
-        "Distribution location"
+        "$6,000",
+        "Sent to Afghanistan"
       ],
       [
-        "April 1",
-        "2022 field update"
+        "$54",
+        "Per family"
       ]
     ],
+    "counted": {
+      "n": 110,
+      "unit": "families"
+    },
     "paragraphs": [
       "Ahead of Ramadan in 2022, Sara Daqiq collected contributions from friends and family and sent $6,000 to Afghanistan. Her Facebook update, dated April 1, records that the funds had been sent for distribution.",
-      "The field report shared by Zia Arman on the same date describes food assistance for 110 families in Daikundi. It lists flour, rice and cooking oil as the contents of the household packages. The photographs document people gathered with supplies at the distribution site.",
-      "The post describes support for households facing severe financial hardship. Contributions collected abroad were turned into essential food supplies and distributed locally."
+      "The field report posted by Ahmad Zia Arman, our Country Coordinator, on the same date describes food assistance for 110 families in Daikundi, with $54 allocated to each family. It lists one bag of flour, one bag of rice and one container of cooking oil as the contents of each household package. The photographs document people gathered with supplies at the distribution site.",
+      "In her update, Sara Daqiq describes the pattern behind the appeal: each year, just before Ramadan, she collects contributions from friends and family and sends them to “one of the most remote places in the world.”"
     ],
     "sections": [
       {
-        "heading": "What was provided",
+        "heading": "What each family received",
         "items": [
-          "Flour for household meals",
-          "Rice as a staple food",
-          "Cooking oil; the field post notes that the oil was not shown in the photographs"
+          "One bag of flour",
+          "One bag of rice",
+          "One container of cooking oil"
+        ],
+        "paragraphs": [
+          "The field report puts the support at $54 per family: $6,000 shared among 110 families."
         ]
       }
     ],
@@ -186,10 +316,28 @@
         "src": "assets/records/2022/facebook-record.png",
         "width": 576,
         "height": 1110,
-        "title": "Original Facebook record",
-        "alt": "Screenshot of the 2022 Facebook post; the reported details are summarized in the page text.",
-        "caption": "Sara Daqiq and Zia Arman · Facebook updates dated April 1, 2022. Screenshot supplied by Dost."
+        "title": "The field report, as posted",
+        "alt": "Facebook posts dated April 1, 2022: Sara Daqiq’s update in English above photographs of families standing beside food sacks in a mountain village, and Zia Arman’s field report in Dari.",
+        "caption": "Public Facebook posts by Sara Daqiq and Ahmad Zia Arman, who posts as Zia Arman, April 1, 2022. The Dari text records $6,000 for 110 families, $54 each."
       }
+    ],
+    "facts": [
+      [
+        "Where",
+        "Daikundi province"
+      ],
+      [
+        "Support",
+        "One bag of flour, one bag of rice and one container of cooking oil per family"
+      ],
+      [
+        "Coordinated by",
+        "Ahmad Zia Arman, who posts as Zia Arman"
+      ],
+      [
+        "Field update",
+        "April 1, 2022"
+      ]
     ]
   },
   {
@@ -199,28 +347,32 @@
     "label": "Distribution report",
     "description": "A May 2021 follow-up records completed assistance for 80 families in Daikundi, following the Ramadan appeal.",
     "source": "https://sadaqiq0.medium.com/eid-gift-2021-7f90825af13f",
-    "sourceLabel": "Read the earlier May 9 fundraising plan",
+    "sourceLabel": "Read the May 9 appeal",
     "published": "May 28, 2021",
     "metrics": [
       [
         "80",
-        "Families reported supported"
+        "Families received food packages"
       ],
       [
-        "Daikundi",
-        "Distribution location"
+        "Miramor",
+        "District in Daikundi province"
       ],
       [
-        "May 28",
-        "2021 completion update"
+        "May 28, 2021",
+        "Field report"
       ]
     ],
+    "counted": {
+      "n": 80,
+      "unit": "families"
+    },
     "paragraphs": [
       "On May 28, 2021, Sara Daqiq reported that donations had helped provide basic necessities to 80 families. The update was accompanied by photographs of households gathered with food packages.",
-      "The field post shared by Zia Arman on the same date identifies the distribution area as Miramor district in Daikundi province. It describes packages containing flour, rice and cooking oil.",
-      "An earlier appeal, published on May 9, had proposed support for 60 families. The later Facebook update records the completed distribution to 80 families. This report uses the follow-up for the household count and keeps the earlier plan as background."
+      "The field report posted by Ahmad Zia Arman, our Country Coordinator, on the same date identifies the distribution area as Miramor district in Daikundi province. It describes one bag of flour, one bag of rice and one container of cooking oil for each family.",
+      "The appeal, published on May 9, had planned to support 60 families. Donations allowed the distribution to reach 80."
     ],
-    "note": "The completed household count comes from the May 28 Facebook update supplied by Dost. The earlier budget was a plan and is not presented as a final account of expenditure.",
+    "note": "Source: public Facebook posts by Sara Daqiq and Ahmad Zia Arman, May 28, 2021. The field report is in Dari; this page summarizes it in English.",
     "sections": [
       {
         "heading": "From appeal to distribution",
@@ -235,12 +387,30 @@
         "src": "assets/records/2021/facebook-record.png",
         "width": 574,
         "height": 846,
-        "title": "Original Facebook record",
-        "alt": "Screenshot of the 2021 Facebook post; the reported details are summarized in the page text.",
-        "caption": "Sara Daqiq and Zia Arman · Facebook updates dated May 28, 2021. Screenshot supplied by Dost."
+        "title": "The field report, as posted",
+        "alt": "Facebook posts dated May 28, 2021: Sara Daqiq’s update in English above photographs of families standing beside food packages along a village lane, and Zia Arman’s field report in Dari.",
+        "caption": "Public Facebook posts by Sara Daqiq and Ahmad Zia Arman, who posts as Zia Arman, May 28, 2021. The Dari text records flour, rice and cooking oil for 80 families in Miramor district."
       }
     ],
-    "sourcePublished": "May 9, 2021"
+    "sourcePublished": "May 9, 2021",
+    "facts": [
+      [
+        "Where",
+        "Miramor district, Daikundi"
+      ],
+      [
+        "Support",
+        "One bag of flour, one bag of rice and one container of cooking oil per family"
+      ],
+      [
+        "Coordinated by",
+        "Ahmad Zia Arman, who posts as Zia Arman"
+      ],
+      [
+        "Field update",
+        "May 28, 2021"
+      ]
+    ]
   },
   {
     "year": 2020,
@@ -262,21 +432,36 @@
       ],
       [
         "44",
-        "Households in care-package account"
+        "Households received care packages"
       ]
     ],
+    "counted": {
+      "n": 44,
+      "unit": "households"
+    },
     "paragraphs": [
       "The report describes sending $5,000 to a trusted shopkeeper in Shahristan district for care packages. The planned support was adjusted to approximately $114 per household so that more families could be included.",
       "A further $1,805.09 was distributed as cash assistance in Kabul. The report explains that photographs from Kabul could not be obtained during the COVID-19 lockdown.",
-      "The care-package account describes 44 households and estimates at least 308 people supported, based on seven people per household. That person count is an estimate, not an individually verified total."
+      "The care packages reached 44 households, an estimated 308 people at seven per household."
     ],
-    "note": "The two reported distribution amounts total $6,805.09. The estimated people count is not used as a cumulative impact claim.",
-    "sources": [
-      {
-        "url": "https://www.gofundme.com/f/aa42a-eid-gift",
-        "label": "View the original Eid Gift 2020 fundraiser",
-        "note": "Created May 3, 2020. This is the appeal; the Medium report is the later distribution account."
-      }
+    "note": "The two amounts total $6,805.09.",
+    "facts": [
+      [
+        "Where",
+        "Shahristan district, Daikundi, and Kabul"
+      ],
+      [
+        "Support",
+        "Care packages in Shahristan; cash assistance in Kabul"
+      ],
+      [
+        "Context",
+        "COVID-19 lockdown"
+      ],
+      [
+        "Published",
+        "May 25, 2020"
+      ]
     ]
   },
   {
@@ -284,26 +469,48 @@
     "title": "Eid food packages and cash assistance",
     "type": "report",
     "label": "Distribution report",
-    "description": "Food packages and cash assistance, with allocations described household by household.",
+    "description": "Food packages and cash assistance for eight families, with the amount for each listed in the original report.",
     "source": "https://sadaqiq0.medium.com/eid-gift-2019-97668ddd575d",
     "sourceLabel": "Read the original report",
     "published": "September 22, 2019",
     "metrics": [
       [
         "$1,031.59",
-        "Funds received, including family gift"
+        "Available after GoFundMe fees, with a $100 family gift"
       ],
       [
-        "$8",
-        "Reported transfer fee"
+        "$1,023.59",
+        "Left after an $8 transfer fee"
+      ],
+      [
+        "8",
+        "Families supported"
       ]
     ],
+    "counted": {
+      "n": 8,
+      "unit": "families"
+    },
     "paragraphs": [
       "The organizer reported receiving $931.59 from GoFundMe after platform fees, plus a $100 family contribution, for $1,031.59 available before the reported $8 transfer fee.",
       "Support combined food packages and cash according to household needs. When two intended recipients could not be reached, the report says families on a waiting list received support instead.",
-      "The original report lists individual allocations. This summary does not infer a final household count or a reconciled distribution total from the incomplete replacement-family details."
+      "The original report lists the amount for each household. Eight families received support."
     ],
-    "note": "Funds received are distinct from the amount ultimately distributed. See the original report for the listed allocations."
+    "note": "",
+    "facts": [
+      [
+        "Support",
+        "Food packages and cash, by household need"
+      ],
+      [
+        "Platform",
+        "GoFundMe"
+      ],
+      [
+        "Published",
+        "September 22, 2019"
+      ]
+    ]
   },
   {
     "year": 2018,
@@ -324,29 +531,37 @@
         "Families supported"
       ]
     ],
+    "counted": {
+      "n": 8,
+      "unit": "families"
+    },
     "paragraphs": [
       "The report looks back on a 2018 fundraiser and describes food packages for six families, followed by cash assistance for two additional families in a remote area.",
       "Its closing summary reports $1,300 distributed among eight families. Food packages included staples such as rice, flour, oil, and macaroni, with deliveries coordinated by relatives in Afghanistan.",
-      "This is the earliest distribution documented by the public reports currently linked here. It does not establish the organization’s legal incorporation date."
+      "This was the first distribution. Dost was incorporated as a nonprofit in April 2023."
     ],
     "note": "The work took place in 2018; the report was published in January 2019.",
-    "evidence": [
-      {
-        "src": "assets/records/2018/facebook-record.png",
-        "width": 564,
-        "height": 487,
-        "title": "Original Facebook record",
-        "alt": "Screenshot of the 2018 Facebook post; the reported details are summarized in the page text.",
-        "caption": "Sara Daqiq · Facebook appeal dated June 4, 2018. Screenshot supplied by Dost."
-      }
-    ],
     "sections": [
       {
-        "heading": "The original online appeal",
+        "heading": "The appeal",
         "paragraphs": [
-          "A Facebook post dated June 4, 2018 shared the early GoFundMe appeal, titled “Gift Eidy to four needy families,” and described increasing the goal to include more families. The later distribution account linked below reports assistance for eight families."
+          "On June 4, 2018, Sara Daqiq shared the appeal with friends, first for four families, and then raised the goal to include more. The report linked below records assistance for eight."
         ]
       }
+    ],
+    "facts": [
+      [
+        "Support",
+        "Food packages for six families; cash for two more"
+      ],
+      [
+        "Appeal",
+        "Shared June 4, 2018, first for four families"
+      ],
+      [
+        "Published",
+        "January 29, 2019"
+      ]
     ]
   }
 ]
