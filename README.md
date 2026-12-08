@@ -78,7 +78,7 @@ The rationale, primary sources, comparison sites, and proposed donor testing tas
 
 ## Archive gallery
 
-The gallery uses original local media, rounded frames, a subtle CSS color treatment, and visible neighboring cards. It supports arrows, direct thumbnail selection, keyboard navigation, and horizontal dragging/swiping on photos. Videos use native controls; moving to another item pauses playback. No automatic movement or playback is used, and reduced-motion preferences are respected.
+The gallery uses original local media, rounded frames and visible neighboring cards. Photographs are shown in their own colors; the earlier sepia tint was removed in December 2026. It supports arrows, direct thumbnail selection, keyboard navigation, and horizontal dragging/swiping on photos. Videos use native controls; moving to another item pauses playback. No automatic movement or playback is used, and reduced-motion preferences are respected.
 
 The gallery is on the Our work page. Media years are awaiting owner confirmation, and an item without a year shows “Afghanistan” in place of a year. The files have no date metadata, and the selected photographs were not matched to the supplied public reports. Do not infer a recording year from a repository commit, upload date, or visual similarity. Set each verified `year` in `content/media.json`, then rebuild. The local video also needs an accurate transcript/captions before claiming full media accessibility.
 
@@ -101,6 +101,22 @@ The dedicated donation page embeds Givebutter widget `L3xbQ8` once and loads the
 
 Publish the campaign in Givebutter and enable the intended one-time/monthly frequencies before publishing this integration. Amounts, recurring settings, branding, optional tips and payment methods are controlled in Givebutter. The website does not create or charge a recurring plan. Givebutter must separately register `dostforgood.org` for embedded Apple Pay to appear. Its widget needs an internet connection; offline archives still work without it.
 
+
+## Color theme
+
+Since December 2026 the site uses blue on white, chosen at the owner’s direction to replace the earlier cream, rust and dark green. Blue is the color of the lapis lazuli mined in Afghanistan. The palette is the single `:root` block at the top of `assets/site.css`; the other shades in the stylesheet are steps of the same hues.
+
+| Token | Value | Used for |
+| --- | --- | --- |
+| `--ink` | `#1a2a49` | Headings, body text, the top bar and the dark bands |
+| `--muted` | `#394b6c` | Secondary text |
+| `--brand`, `--brand-strong` | `#1f58a3`, `#184a8c` | Headline numbers, small labels, the Donate button and its hover |
+| `--paper`, `--white` | `#ffffff` | Page and cards |
+| `--tint`, `--band` | `#ebf1f9`, `#e1e8f2` | Tinted sections |
+| `--line`, `--band-line` | `#d3d8df`, `#d1d9e3` | Borders and dividers |
+| `--on-dark-focus` | `#a9c4ec` | Keyboard focus ring on the dark bands |
+
+Every text and background pair meets WCAG AA; the lowest is the brand blue on a tinted band at 5.7 to 1. Field photographs carry no color filter.
 
 ## Trust review, December 2026
 

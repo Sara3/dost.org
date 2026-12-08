@@ -95,7 +95,7 @@ Additional primary research reviewed:
 | Before | After | Reason |
 | --- | --- | --- |
 | Wide empty mat beside the selected image | Selected image in front, with the previous and next records visibly behind it | Makes the collection apparent and uses the horizontal space. |
-| Different photographic colors and hard edges | Rounded frames and a light warm CSS treatment across photos and video | Visual consistency without replacing or altering the source files. |
+| Different photographic colors and hard edges | Rounded frames; since December 2026 photographs keep their own colors (the light warm tint was removed) | Visual consistency without replacing or altering the source files. |
 | Caption without a date field | Year position directly below the media | Supports understanding of the archive; unknown dates remain explicitly unconfirmed. |
 | A campaign total as the main financial feature | Work areas above the gallery; the latest completed distribution report in the reporting section | Centers the institution and its documented work. Current campaign amounts and supporter counts are omitted at the owner’s request. |
 | Ambiguous contribution language | Clear Donate links to the existing Givebutter campaign | Keeps the donation destination easy to identify. |
