@@ -11,8 +11,6 @@ Every statement added or changed in the trust review and where it comes from. �
 | Listed in IRS Publication 78; gifts tax-deductible to the extent allowed by law | Accountability, footer, donation page, donor questions | The same IRS record: “On Publication 78 Data List: Yes”, deductibility code PC |
 | California nonprofit corporation, incorporated April 4, 2023 | Accountability, About, timeline | Copies of California Secretary of State data (entity 5626837) and the IRS effective date. The state’s own search could not be read; owner to confirm |
 
-The IRS record also lists an automatic revocation dated May 15, 2026 and a reinstatement letter dated October 15, 2026, retroactive to that date. The site neither states nor contradicts this.
-
 ## Money
 
 | Statement | Page | Source |
@@ -26,15 +24,31 @@ The IRS record also lists an automatic revocation dated May 15, 2026 and a reins
 
 | Statement | Page | Source |
 | --- | --- | --- |
-| 249 families and households across five reported distributions | Impact | 8 (2018) + 44 (2020) + 80 (2021) + 110 (2022) + 7 (2025), reports file. The 2019 report and the 2020 cash support in Kabul give no count |
+| 257 families supported across six distributions since 2018 (tagged “Counted”) | Home, Impact | 8 (2018) + 8 (2019) + 44 (2020) + 80 (2021) + 110 (2022) + 7 (2025), added up at build time from the `counted` field of each report in the reports file. Each figure was checked against the original report on December 7, 2026 (see “Original reports” below) |
+| About 1,700 people in those families (tagged “Estimated”) | Home, Impact | 257 × 7 = 1,799, rounded down to the hundred. Seven per household is the figure in the original 2020 report (“7 × 44”, at least 308 people) and the household size the humanitarian clusters in Afghanistan agreed to plan with: Afghanistan Cash and Voucher Working Group, Minimum Expenditure Basket guidance, approved October 2023, https://fscluster.org/sites/default/files/documents/endorsed_ammended_meb_guidance_october_2023_afghanistan_cvwg2.pdf. The UK FCDO’s Afghanistan results methodology calls seven “a commonly applied assumption in Afghanistan”. Measured averages are higher (7.7 in the Afghanistan Living Conditions Survey 2016–17, https://washdata.org/report/afghanistan-alcs-2016-17-analysis-report), so seven is a cautious figure |
+| “How we count”: what is counted, how the estimate is made, what is left out, repeat families | Impact (`#count`) | The reports file. Left out: the 2020 cash support in Kabul (no count in the original) and the years without a distribution report. A family supported in more than one year is counted each time |
 | 110 families; $6,000; $54 per family; flour, rice and cooking oil | Home, Impact, 2022 report, food page | Dari field post of April 1, 2022, in `assets/records/2022/` |
 | 80 families in Miramor district; the appeal had planned for 60 | Home, Impact, 2021 report, timeline | Dari field post of May 28, 2021, in `assets/records/2021/`; the May 9 appeal |
-| 44 households; $5,000 and $1,805.09 | Impact, 2020 report, timeline | Reports file |
-| $1,031.59 available in 2019; $1,023.59 after an $8 transfer fee | 2019 report | Reports file |
-| 8 families (2018); $1,300 distributed | Impact and timeline (families); 2018 report (amount) | Reports file |
+| 44 households; $5,000 and $1,805.09; an estimated 308 people at seven per household | Impact, 2020 report, timeline | Original report on Medium, May 25, 2020: $5,000 to Shahristan at $114 per household, $1,805.09 in cash in Kabul, “7 × 44” and at least 308 people |
+| $1,031.59 available in 2019; $1,023.59 after an $8 transfer fee; 8 families supported | 2019 report, Impact | Original report on Medium, September 22, 2019. Its table lists ten households; two could not be reached and show no amount; the other eight total $1,020.53 |
+| 8 families (2018); $1,300 distributed | Impact and timeline (families); 2018 report (amount) | Original report on Medium, January 29, 2019: packages for six families, cash for two more, “$1,300 between eight families” |
 | Ahmad Zia Arman, who posts as Zia Arman, posted the 2021 and 2022 field reports | Impact, 2021 and 2022 reports, his profile | The posts themselves |
 | Six reported distributions since 2018 | Home, Impact, Accountability, donation page | 2018, 2019, 2020, 2021, 2022 and 2025 in the reports file |
 | 2023, 2024 and 2026 in one line each | Reports index, timeline | Reports file; no distribution report exists for those years |
+
+## Original reports
+
+The five Medium posts linked from the report pages could not be fetched automatically and were read in the owner’s browser on December 7, 2026.
+
+| Post | Published | What it confirms | Not used on the site |
+| --- | --- | --- | --- |
+| How your donation made a big difference (2018) | January 29, 2019 | Eight families; $1,300 | Personal details about the families |
+| Eid Gift 2019 | September 22, 2019 | $931.59 after fees, $100 family gift, $8 transfer fee; eight households with an amount | Personal details about the families |
+| Dear Friends and Family (2020) | May 25, 2020 | $5,000 and $1,805.09; $114 per household; 44 households; at least 308 people at seven each | Personal details about the families. The six household sizes it gives run from five to eleven, so seven is a cautious figure |
+| Eid Gift 2021 (the appeal) | May 9, 2021 | The plan for 60 families at 7,600 AFN each | The statement that donations had fed about 140 families by then: it has no breakdown, and the reports count 60 for 2018 to 2020 |
+| Eid Gift 2025 | February 24, 2026 | $5,226 raised, about $600 and $130 from donations, about $4,496 to seven families | Personal details about the families |
+
+The site reproduces no personal details from these posts.
 
 ## The need
 

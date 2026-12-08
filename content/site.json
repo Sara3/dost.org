@@ -173,8 +173,8 @@
     },
     {
       "year": 2019,
-      "value": "Food packages and cash",
-      "label": "The Eid appeal, household by household",
+      "value": "8 families",
+      "label": "Food packages and cash",
       "text": "When two families could not be reached, families on the waiting list were supported instead.",
       "meta": "2019 · Eid appeal"
     },
@@ -186,27 +186,40 @@
       "meta": "2018 · Eid appeal"
     }
   ],
+  "total": {
+    "perHousehold": 7,
+    "counted": {
+      "tag": "Counted",
+      "label": "families supported across {n} distributions since 2018",
+      "detail": "{sum}, from the {n} reports",
+      "link": "Check the count"
+    },
+    "estimate": {
+      "tag": "Estimated",
+      "label": "people in those families",
+      "detail": "At {per} people per family, as in our 2020 report",
+      "link": "How we estimate"
+    },
+    "method": {
+      "title": "How we count",
+      "counted": "{total} adds up the families counted in the {n} distribution reports: {years}.",
+      "estimated": "About {people} is an estimate, not a count. {total} families at {per} people each comes to {product}. We round down to stay cautious, because a family helped in two years is counted twice. {Per} is the figure our 2020 report used, and the household size commonly used for aid planning in Afghanistan.",
+      "source": {
+        "label": "Afghanistan Cash and Voucher Working Group, October 2023 (PDF)",
+        "url": "https://fscluster.org/sites/default/files/documents/endorsed_ammended_meb_guidance_october_2023_afghanistan_cvwg2.pdf"
+      },
+      "leftOut": "The cash support in Kabul in {y2020} has no count of families. Years without a published distribution report add nothing.",
+      "repeat": "A family helped in two different years counts twice, so the number of different families may be lower."
+    }
+  },
   "numbers": [
     {
-      "value": "249",
-      "label": "families and households supported across five reported distributions",
-      "detail": "8 + 44 + 80 + 110 + 7, from the 2018, 2020, 2021, 2022 and 2025 reports",
-      "href": "reports/index.html",
-      "link": "All reports"
-    },
-    {
-      "value": "110",
-      "label": "families received food packages in one distribution",
-      "detail": "Daikundi province, April 2022",
-      "href": "reports/2022.html",
-      "link": "2022 report"
-    },
-    {
       "value": "$54",
-      "label": "provided one family’s food package in 2022",
+      "label": "paid for one family’s food package in 2022",
       "detail": "A bag of flour, a bag of rice and cooking oil",
       "href": "reports/2022.html",
-      "link": "2022 report"
+      "link": "2022 report",
+      "tag": "Reported"
     }
   ],
   "trust": [

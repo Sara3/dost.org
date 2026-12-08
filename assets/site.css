@@ -927,3 +927,19 @@ a.trust-cell:hover .trust-v{text-decoration:underline;text-underline-offset:4px}
 .proof-figure.is-text{font-size:30px;line-height:1.15;letter-spacing:-.8px}
 .split-after a{text-underline-offset:3px}
 @media(max-width:760px){.proof-figure.is-text{font-size:27px}}
+
+/* The total: a counted figure beside a labeled estimate, with the counting note. */
+.numbers .numbers-tag{order:-2;align-self:flex-start;margin:0 0 16px;font-size:12px;font-weight:650;letter-spacing:1.2px;text-transform:uppercase;line-height:1.5;color:var(--ink);border:1px solid #8f9a8b;border-radius:2px;padding:3px 9px}
+.numbers .numbers-tag.is-estimate{border-style:dashed}
+.numbers-value.is-estimate{color:#4f6156}
+.numbers-detail a{display:table;margin-top:5px}
+.numbers.is-pair{grid-template-columns:repeat(2,minmax(0,1fr));margin:0 0 34px}
+.count-method{padding:30px 0 6px}
+.count-method h2{font:650 13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;letter-spacing:1.7px;text-transform:uppercase}
+.count-method dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px;margin:18px 0 0}
+.count-method dt{font-size:12px;font-weight:650;letter-spacing:1.2px;text-transform:uppercase;color:var(--rust);line-height:1.5}
+.count-method dd{margin:8px 0 0;font-size:14px;line-height:1.6;color:var(--muted)}
+.count-method a{color:var(--ink);text-underline-offset:3px}
+.count-source{display:block;margin-top:8px}
+@media(max-width:1080px){.count-method dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.numbers.is-pair,.count-method dl{grid-template-columns:1fr}.numbers.is-pair{margin-bottom:26px}.count-method dl{gap:20px}}

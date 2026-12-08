@@ -117,18 +117,16 @@ The owner’s rule: every section has to increase a visitor’s trust that Dost 
 | The 2021 and 2022 field posts shown open, as posted | Impact, 2021 and 2022 reports | Public Facebook posts by Sara Daqiq and Zia Arman, in `assets/records/` |
 | “A penny in, a penny out”: 100% of what is raised is meant for families, stated as the goal | Home, Accountability, the donation page, the closing band and footer | The Executive Director’s direction, December 2026; her 2025 letter to supporters |
 | The 2025 split is kept in the 2025 report and linked from the goal; it is not shown elsewhere | Accountability and donor questions link to the 2025 report | Owner’s direction, December 2026: the 2025 figures are not to be showcased, and 2026 is expected to be larger |
-| 249 families and households across five reported distributions, with the sum shown | Impact | 8 + 44 + 80 + 110 + 7 from the 2018, 2020, 2021, 2022 and 2025 reports. Each distribution is counted once; a family helped in two years counts twice |
+| Total since 2018: 257 families (tagged “Counted”) beside about 1,700 people (tagged “Estimated”), with a “How we count” note | Home (above the proof cards), Impact (`impact.html#count`) | Added up at build time from the `counted` field of the six reports in `content/reports.json`: 8 + 8 + 44 + 80 + 110 + 7. The 2019 figure is counted from the table in the original report (ten households listed, two not reached). The estimate is 257 × 7 = 1,799, rounded down; seven per household is the figure in the original 2020 report and the planning figure agreed by the humanitarian clusters in Afghanistan (Cash and Voucher Working Group guidance, October 2023). A family supported in two years counts twice, and the note says so. `scripts/test_site.py` fails if the published total stops matching the reports |
 | Donation page: form first, a panel on where a gift goes, tax-deductibility sentence, what happens after giving | `content/donate.html` | Givebutter emails receipts automatically (givebutter.com help pages) |
 | Get involved page retired; employer matching and the Ramadan gathering moved to the donation page | `donate.html#more-ways` | The 2025 letter to supporters |
 | 2023, 2024 and 2026 no longer have pages of their own; each is accounted for in one line | `reports/index.html`, About timeline | No distribution report exists for those years yet |
 | Afghan Girls Build page retired; the bootcamp is described as team background | Women’s education page, Shakiba Daqiq’s profile | It predates Dost and was not a Dost program |
 | Internal notes removed: “year not yet confirmed”, “still to come”, “supplied by Dost”, “a note on the archive” and similar | Every page | Donor audit |
-| Privacy page now covers the families Dost supports and how to have a photograph removed | `privacy.html` | Site practice: no recipient names or identifying details |
+| Privacy page now covers the families Dost supports and how to have a photograph removed | `privacy.html` | The reports on this site leave out names and personal details; the wording describes this site’s own pages |
 | Smallest text raised from 7–11 px to at least 12 px; body copy to 15–18 px | `assets/site.css` | Design audit |
 
 Taken off the site in this review: the 2018 Facebook screenshot showing a family at close range (`assets/records/2018/`, deleted from the served files; the text record stays), the close-up video and two gallery photographs with recognisable people in the foreground, links to the two Partiful event pages and to the 2020 GoFundMe page (which shows donors’ names), the share buttons, the “need” figures from FEWS NET (out of date) and on literacy, the planned $107 figure from 2023, and the words “registered charity” (in California that means the Attorney General’s registry, which is unconfirmed).
-
-Not on the site, by the owner’s decision still to make: the IRS record also shows that Dost’s exemption was automatically revoked on May 15, 2026 for missed annual filings and reinstated by a letter dated October 15, 2026, retroactive to that date. Nothing on the site contradicts this. Whether to say it on the Accountability page is the owner’s call.
 
 ### Portraits
 
@@ -146,16 +144,15 @@ The first command resizes the photo, removes its metadata and records the new si
 
 ### Checks run on this revision
 
-- `python3 -m unittest test_media` in `scripts/`: 3 tests pass.
-- Internal links, anchors and image references across all 22 pages: none missing.
+- `python3 -m unittest test_media test_site` in `scripts/`, after a build: 7 tests pass. `test_site` checks that the total equals the sum of the reports, that each counted report shows its own count, that the estimate is labeled, and that the 2025 dollar figures appear only in the 2025 report.
+- Internal links, anchors and image references across all 22 pages, and the 36 external links: none missing.
 - axe-core (WCAG 2.1 A and AA, best practice) on all 22 pages at 1440 px and 390 px: no violations, no horizontal overflow, no script errors.
 - Two independent reviews of the rebuilt site, one for facts and one as a skeptical donor; their findings are applied, apart from the items listed under “Still open”.
 
 ### Still open
 
 1. Owner to confirm the legal identity as published (see “Before publishing”).
-2. Not found in the California Attorney General’s Registry of Charities and Fundraisers search on December 7, 2026 (by EIN, by Secretary of State number and by name). Registration is the organization’s to check; nothing on the site claims it.
-3. Facts only the owner can supply: a board or officers list, how funds are transferred to Afghanistan, raised-and-sent figures for each year, the 2023 outcome, 2024 figures, the 2026 report, literacy-class details, dates for the photographs, and whether Givebutter receipts show the EIN.
-6. The site names and shows the Country Coordinator in Afghanistan beside a women’s-education area. Whether that is safe for him is the owner’s judgement.
-4. The Medium reports were not re-read for this revision; an automated check found them reachable without signing in.
-5. The classroom photographs remain in `api/` and can be restored once the people shown have agreed.
+2. Facts only the owner can supply: a board or officers list, how funds are transferred to Afghanistan, raised-and-sent figures for each year, the 2023 outcome, 2024 figures, the 2026 report, literacy-class details, dates for the photographs, and whether Givebutter receipts show the EIN.
+3. Owner to confirm the 2019 count of eight families, taken from the table in the original report, and whether a count exists for the cash support in Kabul in 2020.
+4. The classroom photographs remain in `api/` and can be restored once the people shown have agreed.
+5. Decisions that are the owner’s alone are kept in her own notes, outside this repository.

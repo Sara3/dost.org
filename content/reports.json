@@ -58,6 +58,10 @@
         "Families supported"
       ]
     ],
+    "counted": {
+      "n": 7,
+      "unit": "families"
+    },
     "paragraphs": [
       "In 2025, the community raised $5,226 through a Ramadan appeal and an iftar gathering in San Francisco. The report describes support for seven families, including households in Daikundi and Kabul, with needs ranging from medical treatment and ongoing medication to education, food, and basic household expenses.",
       "The gathering’s food and event expenses came to about $1,500. The organizer paid as much of that as she could herself. About $600 in ingredient costs and $130 in platform fees were paid from donations, leaving about $4,496 for family support.",
@@ -285,6 +289,10 @@
         "Per family"
       ]
     ],
+    "counted": {
+      "n": 110,
+      "unit": "families"
+    },
     "paragraphs": [
       "Ahead of Ramadan in 2022, Sara Daqiq collected contributions from friends and family and sent $6,000 to Afghanistan. Her Facebook update, dated April 1, records that the funds had been sent for distribution.",
       "The field report posted by Ahmad Zia Arman, our Country Coordinator, on the same date describes food assistance for 110 families in Daikundi, with $54 allocated to each family. It lists one bag of flour, one bag of rice and one container of cooking oil as the contents of each household package. The photographs document people gathered with supplies at the distribution site.",
@@ -355,6 +363,10 @@
         "Field report"
       ]
     ],
+    "counted": {
+      "n": 80,
+      "unit": "families"
+    },
     "paragraphs": [
       "On May 28, 2021, Sara Daqiq reported that donations had helped provide basic necessities to 80 families. The update was accompanied by photographs of households gathered with food packages.",
       "The field report posted by Ahmad Zia Arman, our Country Coordinator, on the same date identifies the distribution area as Miramor district in Daikundi province. It describes one bag of flour, one bag of rice and one container of cooking oil for each family.",
@@ -423,6 +435,10 @@
         "Households received care packages"
       ]
     ],
+    "counted": {
+      "n": 44,
+      "unit": "households"
+    },
     "paragraphs": [
       "The report describes sending $5,000 to a trusted shopkeeper in Shahristan district for care packages. The planned support was adjusted to approximately $114 per household so that more families could be included.",
       "A further $1,805.09 was distributed as cash assistance in Kabul. The report explains that photographs from Kabul could not be obtained during the COVID-19 lockdown.",
@@ -453,7 +469,7 @@
     "title": "Eid food packages and cash assistance",
     "type": "report",
     "label": "Distribution report",
-    "description": "Food packages and cash assistance, with allocations described household by household.",
+    "description": "Food packages and cash assistance for eight families, with the amount for each listed in the original report.",
     "source": "https://sadaqiq0.medium.com/eid-gift-2019-97668ddd575d",
     "sourceLabel": "Read the original report",
     "published": "September 22, 2019",
@@ -465,12 +481,20 @@
       [
         "$1,023.59",
         "Left after an $8 transfer fee"
+      ],
+      [
+        "8",
+        "Families supported"
       ]
     ],
+    "counted": {
+      "n": 8,
+      "unit": "families"
+    },
     "paragraphs": [
       "The organizer reported receiving $931.59 from GoFundMe after platform fees, plus a $100 family contribution, for $1,031.59 available before the reported $8 transfer fee.",
       "Support combined food packages and cash according to household needs. When two intended recipients could not be reached, the report says families on a waiting list received support instead.",
-      "The original report lists the allocation for each household."
+      "The original report lists the amount for each household. Eight families received support."
     ],
     "note": "",
     "facts": [
@@ -507,6 +531,10 @@
         "Families supported"
       ]
     ],
+    "counted": {
+      "n": 8,
+      "unit": "families"
+    },
     "paragraphs": [
       "The report looks back on a 2018 fundraiser and describes food packages for six families, followed by cash assistance for two additional families in a remote area.",
       "Its closing summary reports $1,300 distributed among eight families. Food packages included staples such as rice, flour, oil, and macaroni, with deliveries coordinated by relatives in Afghanistan.",

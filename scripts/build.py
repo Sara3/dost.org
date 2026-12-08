@@ -34,6 +34,13 @@ SITE = json.loads((ROOT / 'content/site.json').read_text())
 ORG = json.loads((ROOT / 'content/org.json').read_text())
 EIN = ORG['ein']
 IRS_SEARCH = ORG['verify'][0]['url']
+# The total is added up from the reports that give a count, so it cannot drift away from them.
+COUNTED = sorted((r['year'], r['counted']['n'], r['counted']['unit']) for r in REPORTS if r.get('counted'))
+TOTAL = sum(n for _, n, _ in COUNTED)
+PER_HOUSEHOLD = SITE['total']['perHousehold']
+PEOPLE_ESTIMATE = TOTAL * PER_HOUSEHOLD // 100 * 100
+assert TOTAL * PER_HOUSEHOLD % 100, 'The estimate note says "we round down"; reword it in content/site.json when the product is already a round hundred.'
+NUMBER_WORDS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten']
 SITE_URL = 'https://dostforgood.org'
 SOCIAL_IMAGE = 'assets/social-card.jpg'
 PEOPLE = {person['id']: person for person in TEAM}
@@ -162,8 +169,31 @@ def gallery():
  return html if any(item['type']=='video' for item in MEDIA) else html.replace('Photographs and video','Photographs').replace('photograph or video','photograph')
 def portrait_figure(person,p=''):
  return f'<figure class="founder-portrait"><img src="{p}{e(person["image"])}" width="{person["width"]}" height="{person["height"]}" loading="lazy" alt="{e(person["name"])}"><figcaption><strong>{e(person["name"])}</strong><span>{e(person["role"])}</span></figcaption></figure>'
-def numbers(p=''):
- return '<dl class="numbers">'+''.join(f'<div><dt>{e(item["label"])}</dt><dd class="numbers-value">{e(item["value"])}</dd><dd class="numbers-detail">{e(item["detail"])} · <a href="{p}{item["href"]}">{e(item["link"])}</a></dd></div>' for item in SITE['numbers'])+'</dl>'
+def total_words(p=''):
+ years=[f'<span class="nowrap"><a href="{p}reports/{year}.html">{year}</a> ({n}{"" if unit=="families" else " "+unit})</span>' for year,n,unit in COUNTED]
+ return {'{total}':f'{TOTAL:,}','{people}':f'{PEOPLE_ESTIMATE:,}','{product}':f'{TOTAL*PER_HOUSEHOLD:,}','{sum}':' + '.join(str(n) for _,n,_ in COUNTED),
+  '{n}':NUMBER_WORDS[len(COUNTED)],'{per}':NUMBER_WORDS[PER_HOUSEHOLD],'{Per}':NUMBER_WORDS[PER_HOUSEHOLD].capitalize(),
+  '{years}':', '.join(years[:-1])+' and '+years[-1],'{y2020}':f'<a href="{p}reports/2020.html">2020</a>'}
+def total_text(value,p=''):
+ value=e(value)
+ for key,word in total_words(p).items():value=value.replace(key,word)
+ return value
+def total_tiles(here=False):
+ t=SITE['total'];target=('' if here else 'impact.html')+'#count'
+ return [dict(t['counted'],value=f'{TOTAL:,}',href=target),dict(t['estimate'],value=f'≈ {PEOPLE_ESTIMATE:,}',say=f'About {PEOPLE_ESTIMATE:,}',href=target,estimate=True)]
+def numbers(p='',items=None,pair=False,here=False):
+ def tile(item):
+  href=item['href'] if item['href'].startswith('#') else p+item['href']
+  value=f'<span aria-hidden="true">{e(item["value"])}</span><span class="sr-only">{e(item["say"])}</span>' if item.get('say') else e(item['value'])
+  soft=' is-estimate' if item.get('estimate') else ''
+  tag=f'<dd class="numbers-tag{soft}">{e(item["tag"])}</dd>' if item.get('tag') else ''
+  return f'<div><dt>{total_text(item["label"],p)}</dt>{tag}<dd class="numbers-value{soft}">{value}</dd><dd class="numbers-detail">{total_text(item["detail"],p)} <a href="{e(href)}">{e(item["link"])}</a></dd></div>'
+ return f'<dl class="numbers{" is-pair" if pair else ""}">'+''.join(tile(item) for item in (items or total_tiles(here)+SITE['numbers']))+'</dl>'
+def count_method(p=''):
+ m=SITE['total']['method']
+ source=f' <span class="count-source">Source: <a href="{e(m["source"]["url"])}">{e(m["source"]["label"])}</a></span>'
+ rows=[('Counted',total_text(m['counted'],p)),('Estimated',total_text(m['estimated'],p)+source),('Left out',total_text(m['leftOut'],p)),('Repeat families',total_text(m['repeat'],p))]
+ return f'<section class="count-method" id="count" aria-labelledby="count-title"><h2 id="count-title">{e(m["title"])}</h2><dl>'+''.join(f'<div><dt>{e(k)}</dt><dd>{v}</dd></div>' for k,v in rows)+'</dl></section>'
 def trust_bar(p=''):
  cells=[]
  for item in SITE['trust']:
@@ -246,7 +276,9 @@ def fill(template,p=''):
   '{{TEAM_PROFILES}}':team_profiles,
   '{{CTA}}':lambda:cta(p),
   '{{TRUST_BAR}}':lambda:trust_bar(p),
-  '{{NUMBERS}}':lambda:numbers(p),
+  '{{NUMBERS}}':lambda:numbers(p,here=True),
+  '{{TOTAL}}':lambda:numbers(p,total_tiles(),pair=True),
+  '{{COUNT_METHOD}}':lambda:count_method(p),
   '{{PROOF_FEATURED}}':lambda:proof(p,SITE['featured']),
   '{{PROOF}}':lambda:proof(p),
   '{{FIELD_STRIP}}':lambda:field_strip(p),
@@ -323,7 +355,7 @@ for position,r in enumerate(REPORTED):
  (ROOT/f'reports/{r["year"]}.html').write_text(page(f'{r["year"]} · {r["title"]}',body,'../',r['description'],path=f'reports/{r["year"]}.html',current='impact'))
 contact=f'''<main id="main"><div class="container"><section class="page-intro"><div class="breadcrumbs"><a href="index.html">Home</a> / Contact</div><p class="eyebrow">Contact Dost</p><h1>Talk to us.</h1><p>Questions about a report, a donation receipt, employer matching or anything else on this site.</p></section><div class="contact-grid"><section class="contact-card" aria-labelledby="contact-email-heading"><p class="eyebrow">The Dost team</p><h2 id="contact-email-heading">Get in touch.</h2><a class="contact-email" href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a><p>Write to Sara Daqiq, Executive Director, and the Dost team.</p><a class="button" href="mailto:{CONTACT_EMAIL}">Email the team {ARROW}</a><dl class="contact-identity"><div><dt>Organization</dt><dd>Dost, a 501(c)(3) public charity</dd></div><div><dt>EIN</dt><dd>{EIN}</dd></div><div><dt>Based in</dt><dd>{e(ORG["city"])}</dd></div></dl></section><div class="contact-copy"><h2>How we can help.</h2><details open><summary>Donation receipts</summary><p>Givebutter, our donation platform, emails a receipt when your gift goes through. For a copy, include the date of your gift and the email address you used. Please do not send payment-card details.</p></details><details><summary>Employer matching</summary><p>Your employer’s portal will ask for our legal name and EIN: Dost, {EIN}. If you cannot find us there, write to us and we will help.</p></details><details><summary>Questions about a report</summary><p>Tell us the year and the figure you are asking about, and we will point you to its source.</p></details><details><summary>A correction, or a photograph that should come down</summary><p>If something on this site is wrong, or a photograph should be removed, tell us and we will fix it.</p></details><p>For how we handle information, see <a href="privacy.html">privacy and protection</a>. For our legal status and documents, see <a href="accountability.html">accountability</a>.</p></div></div></div></main>'''
 (ROOT/'contact.html').write_text(page('Contact',contact,description='Write to the Dost team about a report, a donation receipt, employer matching or a correction.',path='contact.html',current='contact'))
-privacy=f'''<main id="main"><div class="container privacy"><section class="page-intro"><div class="breadcrumbs"><a href="index.html">Home</a> / Privacy and protection</div><p class="eyebrow">Privacy &amp; protection</p><h1>Protecting people<br>and information.</h1><p>How Dost protects the families it supports, and what this website does with your information.</p></section><h2>The families we support</h2><p>We do not publish the names of people who receive support, or details that could identify a family. Reports describe support by kind and by place, never by person.</p><h2>Photographs</h2><p>The field photographs on this site were taken at food distributions in Afghanistan. If a photograph should come down, write to <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a> and we will remove it.</p><h2>Donations</h2><p>Donations are made through Givebutter. Your payment details are entered into Givebutter’s form and are not stored on this website. See <a href="https://givebutter.com/privacy">Givebutter’s privacy policy</a>.</p><h2>Contact messages</h2><p>This website has no contact form. When you email <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a>, Dost receives your email address and whatever you choose to include. We use it to answer you.</p><h2>This website</h2><p>This site does not use analytics or advertising trackers. The donation page loads Givebutter’s form, which may set cookies under Givebutter’s privacy policy. Reports link to their original accounts on Medium, which has its own privacy practices.</p><h2>Questions</h2><p>Write to us through the <a href="contact.html">contact page</a>.</p></div></main>'''
+privacy=f'''<main id="main"><div class="container privacy"><section class="page-intro"><div class="breadcrumbs"><a href="index.html">Home</a> / Privacy and protection</div><p class="eyebrow">Privacy &amp; protection</p><h1>Protecting people<br>and information.</h1><p>How Dost protects the families it supports, and what this website does with your information.</p></section><h2>The families we support</h2><p>The reports on this site say what families received, not who they are. We leave out names and personal details, and describe support by kind and by place.</p><h2>Photographs</h2><p>The field photographs on this site were taken at food distributions in Afghanistan. If a photograph should come down, write to <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a> and we will remove it.</p><h2>Donations</h2><p>Donations are made through Givebutter. Your payment details are entered into Givebutter’s form and are not stored on this website. See <a href="https://givebutter.com/privacy">Givebutter’s privacy policy</a>.</p><h2>Contact messages</h2><p>This website has no contact form. When you email <a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a>, Dost receives your email address and whatever you choose to include. We use it to answer you.</p><h2>This website</h2><p>This site does not use analytics or advertising trackers. The donation page loads Givebutter’s form, which may set cookies under Givebutter’s privacy policy. Reports link to their original accounts on Medium, which has its own privacy practices.</p><h2>Questions</h2><p>Write to us through the <a href="contact.html">contact page</a>.</p></div></main>'''
 (ROOT/'privacy.html').write_text(page('Privacy and protection',privacy,description='How Dost protects the families it supports, and what this website does with donor and visitor information.',path='privacy.html'))
 
 # Load Givebutter only on the dedicated donation page, once per document.
