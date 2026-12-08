@@ -96,16 +96,6 @@
     "area": "Medical support",
     "description": "Financial assistance with treatment, medication and other medical expenses.",
     "bodyHeading": "Help with the cost of care.",
-    "metrics": [
-      [
-        "7",
-        "Families supported in 2025"
-      ],
-      [
-        "≈ $4,496",
-        "All direct family support in 2025; medical costs are part of it"
-      ]
-    ],
     "paragraphs": [
       "Medical support is given as financial assistance to a household, toward the cost of treatment, doctor visits or medication.",
       "The 2025 distribution report is the fullest account. Of the seven families supported, several received help with surgery, doctor visits or ongoing medication.",
@@ -127,7 +117,7 @@
         "note": "Seven families, with the costs paid from donations shown separately."
       }
     ],
-    "note": "≈ marks an approximate amount.",
+    "note": "",
     "proof": "In 2025, support for seven families included surgery, doctor visits and ongoing medication."
   },
   {

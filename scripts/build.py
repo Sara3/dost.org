@@ -54,11 +54,6 @@ def icon(name):
 def brand(p=''):
  return f'<a class="brand" href="{p}index.html" aria-label="Dost home"><span class="wordmark">dost</span></a>'
 NAV = [('work','work.html','Our work'),('impact','impact.html','Impact'),('accountability','accountability.html','Accountability'),('about','about.html','About'),('contact','contact.html','Contact')]
-def featured_report():
- return next(r for r in REPORTS if r.get('breakdown',{}).get('feature'))
-def share():
- parts=featured_report()['breakdown']['parts']
- return round(parts[0]['amount']/sum(part['amount'] for part in parts)*100)
 def header(p='',current=''):
  links=''.join(f'<a href="{p}{href}"'+(' aria-current="page"' if key==current else '')+f'>{label}</a>' for key,href,label in NAV)
  return f'''<a class="skip" href="#main">Skip to content</a>
@@ -189,7 +184,7 @@ def action_link(action,p='',button=False):
 def proof(p='',years=None):
  items=[item for item in SITE['delivered'] if years is None or item['year'] in years]
  if years:items.sort(key=lambda item:years.index(item['year']))
- return '<div class="proof-grid">'+''.join(f'<a class="proof" href="{p}reports/{item["year"]}.html"><span class="proof-meta">{e(item["meta"])}</span><strong class="proof-figure">{e(item["value"])}</strong><span class="proof-label">{e(item["label"])}</span><span class="proof-text">{e(item["text"])}</span><span class="proof-source">Read the {item["year"]} report <span aria-hidden="true">→</span></span></a>' for item in items)+'</div>'
+ return '<div class="proof-grid">'+''.join(f'<a class="proof" href="{p}reports/{item["year"]}.html"><span class="proof-meta">{e(item["meta"])}</span><strong class="proof-figure{"" if any(ch.isdigit() for ch in item["value"]) else " is-text"}">{e(item["value"])}</strong><span class="proof-label">{e(item["label"])}</span><span class="proof-text">{e(item["text"])}</span><span class="proof-source">Read the {item["year"]} report <span aria-hidden="true">→</span></span></a>' for item in items)+'</div>'
 FIELD=[('truck','Sacks of flour and rice are unloaded from a truck and set out in rows in the mountains.','Unloading flour and rice for a distribution'),
  ('hillside','A long line of people along a village path, each beside a food package.','Families collect food packages along a village path'),
  ('rows','Rows of white food sacks on a slope below mud-brick village houses.','Food packages set out below village houses')]
@@ -206,9 +201,6 @@ def model_block(p='',link=True):
  rows=''.join(f'<div><dt>{e(row["k"])}</dt><dd>{e(row["v"])}</dd></div>' for row in m['rows'])
  more=f'<a class="text-link" href="{p}accountability.html#money">How we account for it <span aria-hidden="true">→</span></a>' if link else ''
  return f'<div class="split-feature model"><div><p class="eyebrow">{e(m["eyebrow"])}</p><p class="split-stat">{e(m["figure"])}</p><p class="split-lead">{e(m["lead"])}</p><p class="model-text">{e(m["text"])}</p></div><div class="split-card"><dl class="model-rows">{rows}</dl>{more}</div></div>'
-def split_feature(p=''):
- r=featured_report()
- return f'<div class="split-feature exception"><div><p class="eyebrow">{r["year"]} · Where the money went</p><p class="split-stat">≈ {share()}%</p><p class="split-lead">went directly to families in {r["year"]}, when part of the gathering’s food and the platform fees were paid from donations.</p></div><div class="split-card">{breakdown(r["breakdown"],"h3")}<a class="text-link" href="{p}reports/{r["year"]}.html">Read the {r["year"]} report <span aria-hidden="true">→</span></a></div></div>'
 def verify(p='',here=False):
  rows=''.join(f'<li><a href="{e(item["url"])}"><span class="verify-name">{e(item["name"])}</span><span class="verify-what">{e(item["what"])}</span><span class="verify-go" aria-hidden="true">↗</span></a></li>' for item in ORG['verify'])
  if not here:rows+=f'<li><a href="{p}reports/index.html"><span class="verify-name">Distribution reports</span><span class="verify-what">Six reports since 2018, each with its figures and its sources.</span><span class="verify-go" aria-hidden="true">→</span></a></li>'
@@ -259,7 +251,6 @@ def fill(template,p=''):
   '{{PROOF}}':lambda:proof(p),
   '{{FIELD_STRIP}}':lambda:field_strip(p),
   '{{FIELD_REPORTS}}':lambda:field_reports(p),
-  '{{SPLIT_FEATURE}}':lambda:split_feature(p),
   '{{MODEL}}':lambda:model_block(p),
   '{{MODEL_HERE}}':lambda:model_block(p,link=False),
   '{{VERIFY}}':lambda:verify(p),
@@ -280,7 +271,6 @@ def fill(template,p=''):
   '{{CONTACT_EMAIL}}':CONTACT_EMAIL,
   '{{GIVEBUTTER}}':GIVEBUTTER,
   '{{EIN}}':EIN,
-  '{{SHARE}}':lambda:str(share()),
   '{{FOUNDER_QUOTE}}':e(SITE['founder']['quote']),
   '{{FOUNDER_CONTEXT}}':e(SITE['founder']['context']),
   '{{PORTRAIT_SARA}}':lambda:portrait_figure(PEOPLE['sara-daqiq'],p),

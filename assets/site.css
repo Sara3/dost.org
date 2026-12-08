@@ -923,3 +923,7 @@ a.trust-cell:hover .trust-v{text-decoration:underline;text-underline-offset:4px}
 .people-line-section{padding-block:76px}
 .need-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:760px){.need-grid{grid-template-columns:1fr}.people-line-section{padding-block:56px}}
+
+.proof-figure.is-text{font-size:30px;line-height:1.15;letter-spacing:-.8px}
+.split-after a{text-underline-offset:3px}
+@media(max-width:760px){.proof-figure.is-text{font-size:27px}}

@@ -19,7 +19,7 @@ The IRS record also lists an automatic revocation dated May 15, 2026 and a reins
 | --- | --- | --- |
 | “A penny in, a penny out”; the goal is that 100% of what is raised goes to families | Home, Accountability, donation page, closing band, footer, donor questions | The Executive Director, December 7, 2026 |
 | The organizers pay costs themselves wherever they can | The same pages | Her 2025 letter to supporters: she covered the event’s cost as far as she could, and about $600 came out of the fundraiser |
-| In 2025 about 86% went directly to families | Accountability, 2025 report, donor questions | Reports file: ≈ $4,496 of $5,226; ≈ $600 ingredients and ≈ $130 platform fees from donations |
+| In 2025 about 86% went directly to families | 2025 report only; Accountability and the donor questions link to it | Reports file: ≈ $4,496 of $5,226; ≈ $600 ingredients and ≈ $130 platform fees from donations |
 | Givebutter emails a receipt when a gift goes through | Donation page, Contact, donor questions | Givebutter’s help pages. Whether Dost’s receipts show the EIN is for the owner to check |
 
 ## Results
@@ -30,8 +30,8 @@ The IRS record also lists an automatic revocation dated May 15, 2026 and a reins
 | 110 families; $6,000; $54 per family; flour, rice and cooking oil | Home, Impact, 2022 report, food page | Dari field post of April 1, 2022, in `assets/records/2022/` |
 | 80 families in Miramor district; the appeal had planned for 60 | Home, Impact, 2021 report, timeline | Dari field post of May 28, 2021, in `assets/records/2021/`; the May 9 appeal |
 | 44 households; $5,000 and $1,805.09 | Impact, 2020 report, timeline | Reports file |
-| $1,031.59 available in 2019; $1,023.59 after an $8 transfer fee | Impact (rounded to $1,032), 2019 report | Reports file |
-| 8 families, $1,300 (2018) | Impact, 2018 report, timeline | Reports file |
+| $1,031.59 available in 2019; $1,023.59 after an $8 transfer fee | 2019 report | Reports file |
+| 8 families (2018); $1,300 distributed | Impact and timeline (families); 2018 report (amount) | Reports file |
 | Ahmad Zia Arman, who posts as Zia Arman, posted the 2021 and 2022 field reports | Impact, 2021 and 2022 reports, his profile | The posts themselves |
 | Six reported distributions since 2018 | Home, Impact, Accountability, donation page | 2018, 2019, 2020, 2021, 2022 and 2025 in the reports file |
 | 2023, 2024 and 2026 in one line each | Reports index, timeline | Reports file; no distribution report exists for those years |
