@@ -104,19 +104,19 @@ Publish the campaign in Givebutter and enable the intended one-time/monthly freq
 
 ## Color theme
 
-Since December 2026 the site uses blue on white, chosen at the owner’s direction to replace the earlier cream, rust and dark green. Blue is the color of the lapis lazuli mined in Afghanistan. The palette is the single `:root` block at the top of `assets/site.css`; the other shades in the stylesheet are steps of the same hues.
+Since December 2026 the site uses deep blue on white, chosen at the owner’s direction to replace the earlier cream, rust and dark green. Blue is the color of the lapis lazuli mined in Afghanistan, and the hue most often rated trustworthy in website experiments; no light blue is used as a surface. The palette is the single `:root` block at the top of `assets/site.css`.
 
 | Token | Value | Used for |
 | --- | --- | --- |
-| `--ink` | `#1a2a49` | Headings, body text, the top bar and the dark bands |
+| `--ink` | `#1a2a49` | Headings, body text, the top bar, the homepage hero and the closing band |
 | `--muted` | `#394b6c` | Secondary text |
 | `--brand`, `--brand-strong` | `#1f58a3`, `#184a8c` | Headline numbers, small labels, the Donate button and its hover |
 | `--paper`, `--white` | `#ffffff` | Page and cards |
-| `--tint`, `--band` | `#ebf1f9`, `#e1e8f2` | Tinted sections |
-| `--line`, `--band-line` | `#d3d8df`, `#d1d9e3` | Borders and dividers |
+| `--tint`, `--band` | `#f5f6f8`, `#f0f2f5` | Neutral gray sections |
+| `--line`, `--band-line` | `#d9dce1`, `#d5d9df` | Borders and dividers |
 | `--on-dark-focus` | `#a9c4ec` | Keyboard focus ring on the dark bands |
 
-Every text and background pair meets WCAG AA; the lowest is the brand blue on a tinted band at 5.7 to 1. Field photographs carry no color filter.
+Every text and background pair meets WCAG AA; the lowest is the brand blue on a gray band at 6.3 to 1. Field photographs carry no color filter.
 
 ## Trust review, December 2026
 
