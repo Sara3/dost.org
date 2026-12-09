@@ -26,7 +26,7 @@ The downloadable website includes optimized media and the updater, with empty ye
 - `scripts/visuals.py` draws the money bars, timeline and gift flow.
 - `assets/` — shared design and interactions; `assets/field/` holds the hero and field photographs; `assets/records/` holds the dated field posts for 2021 and 2022.
 - `downloads/dost-report-archive.zip` — the six report summaries for offline reading. Unzip and open `START-HERE.html`.
-- `api/` — existing organization photographs, preserved from the original repository.
+- `api/` — original photographs that pages still use, and two portrait sources. Files that no page shows are not served.
 - `scripts/build.py` — standard-library generator for the pages and archive.
 - `_redirects` — sends the addresses of retired pages to their replacements.
 
@@ -87,7 +87,7 @@ The gallery is on the Our work page. Media years are awaiting owner confirmation
 
 Ahmad Zia Arman is included in the team section with the responsibilities provided by the owner. The edited portrait is `assets/ahmad-zia-arman-headshot.png`; the original user-supplied image was not overwritten. The built-in image generator replaced the background and adjusted the lighting and framing. The exact prompt is recorded in `docs/ahmad-portrait-edit.txt`.
 
-The hero is a food-distribution photograph, `assets/field/hero.jpg`, cropped from `api/content/images/2.jpg`. The two classroom photographs that were the hero and the first gallery image are no longer displayed, because the people in them can be recognised; they remain in `api/`. The team presents Sara Daqiq, Shakiba Daqiq and Ahmad Zia Arman.
+The hero is a food-distribution photograph, `assets/field/hero.jpg`, cropped from `api/content/images/2.jpg`. The two classroom photographs that were the hero and the first gallery image are no longer displayed or served, because the people in them can be recognised. The team presents Sara Daqiq, Shakiba Daqiq and Ahmad Zia Arman.
 
 
 ## Team biographies
@@ -142,7 +142,7 @@ The owner’s rule: every section has to increase a visitor’s trust that Dost 
 | Privacy page now covers the families Dost supports and how to have a photograph removed | `privacy.html` | The reports on this site leave out names and personal details; the wording describes this site’s own pages |
 | Smallest text raised from 7–11 px to at least 12 px; body copy to 15–18 px | `assets/site.css` | Design audit |
 
-Taken off the site in this review: the 2018 Facebook screenshot showing a family at close range (`assets/records/2018/`, deleted from the served files; the text record stays), the close-up video and two gallery photographs with recognisable people in the foreground, links to the two Partiful event pages and to the 2020 GoFundMe page (which shows donors’ names), the share buttons, the “need” figures from FEWS NET (out of date) and on literacy, the planned $107 figure from 2023, and the words “registered charity” (in California that means the Attorney General’s registry, which is unconfirmed).
+Taken off the site in this review: the 2018 Facebook screenshot showing a family at close range (`assets/records/2018/`, deleted from the served files; the text record stays), the close-up video and two gallery photographs with recognisable people in the foreground, links to the two Partiful event pages and to the 2020 GoFundMe page (which shows donors’ names), the share buttons, the “need” figures from FEWS NET (out of date) and on literacy, the planned $107 figure from 2023, and the words “registered charity” (in California that means the Attorney General’s registry, which is unconfirmed). On December 9, 2026 every photograph and video that no page showed was taken out of the served files, so none can be opened by direct address.
 
 ### Portraits
 
@@ -156,7 +156,7 @@ python3 scripts/optimize_images.py portrait sara-daqiq ~/Downloads/linkedin-phot
 python3 scripts/build.py
 ```
 
-The first command resizes the photo, removes its metadata and records the new size in `content/team.json`. Sara Daqiq’s portrait is her LinkedIn profile photo, installed this way on December 7, 2026; the earlier photograph remains, unused, at `api/headshots/sara.png`. The portrait appears on the team card, the profile dialog, the profile page, the homepage note and Our story. Running `python3 scripts/optimize_images.py` with no arguments refreshes every portrait, the gallery thumbnails in `assets/gallery/thumbs/` and the link-preview image `assets/social-card.jpg`.
+The first command resizes the photo, removes its metadata and records the new size in `content/team.json`. Sara Daqiq’s portrait is her LinkedIn profile photo, installed this way on December 7, 2026; the earlier photograph is no longer served. The portrait appears on the team card, the profile dialog, the profile page, the homepage note and Our story. Running `python3 scripts/optimize_images.py` with no arguments refreshes every portrait, the gallery thumbnails in `assets/gallery/thumbs/` and the link-preview image `assets/social-card.jpg`.
 
 ### Checks run on this revision
 
@@ -170,5 +170,5 @@ The first command resizes the photo, removes its metadata and records the new si
 1. Owner to confirm the legal identity as published (see “Before publishing”).
 2. Facts only the owner can supply: a board or officers list, how funds are transferred to Afghanistan, raised-and-sent figures for each year, the 2023 outcome, 2024 figures, the 2026 report, literacy-class details, dates for the photographs, and whether Givebutter receipts show the EIN.
 3. Owner to confirm the 2019 count of eight families, taken from the table in the original report, and whether a count exists for the cash support in Kabul in 2020.
-4. The classroom photographs remain in `api/` and can be restored once the people shown have agreed.
+4. Photographs that show recognisable people return only by the owner’s decision and with the agreement of the people shown.
 5. Decisions that are the owner’s alone are kept in her own notes, outside this repository.
